@@ -1,0 +1,3 @@
+[decompose] te_CoraFull-CL_2_bare_[None]_GCN_{'h_dims': [256], 'dropout': 0.0, 'batch_norm': False}_True_True_200_1.pkl repeat 0: old tasks end 0.837 restored 0.837 probe_final 0.904 norm x0.469  (reproduces CGLB: True, max dev 0.0000)
+[skip] /workspace/NeurocomputingExpansion/cglb_results_v2/GCN/adamw_wd0.05/seed1/decomposition__te_CoraFull-CL_2_bare_[None]_GCN_{'h_dims': [256], 'dropout': 0.0, 'batch_norm': False}_True_True_200_1.json
+[decompose] te_CoraFull-CL_2_lwf_[1.0, 20.0]_GCN_{'h_dims': [256], 'dropout': 0.0, 'batch_norm': False}_True_True_200_1.pkl repeat 0: old tasks end 0.793 restored 0.768 probe_final 0.894 norm x0.340  (reproduces CGLB: True, max dev 0.0000)

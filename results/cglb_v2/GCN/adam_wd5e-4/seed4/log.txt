@@ -1,0 +1,10 @@
+no_inter_task_edges/tsk_IL/train_ratio_0.6/val_CoraFull-CL_2_bare_[None]_GCN_{'h_dims': [256], 'dropout': 0.0, 'batch_norm': False}_True_True_200_1
+AP:57.92,AF:-37.45
+no_inter_task_edges/tsk_IL/train_ratio_0.6/val_CoraFull-CL_2_lwf_[1.0, 2.0]_GCN_{'h_dims': [256], 'dropout': 0.0, 'batch_norm': False}_True_True_200_1
+AP:50.5,AF:-45.81
+no_inter_task_edges/tsk_IL/train_ratio_0.6/val_CoraFull-CL_2_lwf_[10.0, 2.0]_GCN_{'h_dims': [256], 'dropout': 0.0, 'batch_norm': False}_True_True_200_1
+AP:64.66,AF:-31.39
+no_inter_task_edges/tsk_IL/train_ratio_0.6/val_CoraFull-CL_2_lwf_[1.0, 20.0]_GCN_{'h_dims': [256], 'dropout': 0.0, 'batch_norm': False}_True_True_200_1
+AP:57.46,AF:-38.87
+no_inter_task_edges/tsk_IL/train_ratio_0.6/val_CoraFull-CL_2_lwf_[10.0, 20.0]_GCN_{'h_dims': [256], 'dropout': 0.0, 'batch_norm': False}_True_True_200_1
+AP:57.26,AF:-38.77

@@ -1,0 +1,29 @@
+diff --git a/NCGL/Backbones/gnnconv.py b/NCGL/Backbones/gnnconv.py
+index eace478533bd19428c9b85f7f9b9bcb1f2c9e184..71eba2f2edce88d245901994c0b74bd32ba5459e 100644
+--- a/NCGL/Backbones/gnnconv.py
++++ b/NCGL/Backbones/gnnconv.py
+@@ -155,7 +155,7 @@ def signed_constant(module):
+     std = gain / math.sqrt(fan)
+     module.weight.data = module.weight.data.sign() * std
+ 
+-gcn_msg = fn.copy_src(src='h', out='m')
++gcn_msg = fn.copy_u('h', 'm')
+ gcn_reduce = fn.sum(msg='m', out='h')
+ class GCNLayer(nn.Module):
+     def __init__(self, in_feats, out_feats, negative_slope=0.2):
+diff --git a/NCGL/Backbones/utils.py b/NCGL/Backbones/utils.py
+index 09c278eddb4bd42e90588df2cecf6e588311650d..21340deb37afcd6ed7bacea77266a5478e939d57 100644
+--- a/NCGL/Backbones/utils.py
++++ b/NCGL/Backbones/utils.py
+@@ -9,6 +9,11 @@ from sklearn.metrics import f1_score
+ from sklearn.model_selection import train_test_split
+ from ogb.nodeproppred import DglNodePropPredDataset
+ import dgl
++
++# DGL 2.x renamed NodeDataLoader to DataLoader. Keep the legacy name used
++# by this CGLB codebase available across both API generations.
++if not hasattr(dgl.dataloading, 'NodeDataLoader'):
++    dgl.dataloading.NodeDataLoader = dgl.dataloading.DataLoader
+ from dgl.data import CoraGraphDataset, CoraFullDataset, register_data_args, RedditDataset
+ from ogb.graphproppred import DglGraphPropPredDataset, collate_dgl, Evaluator
+ import copy

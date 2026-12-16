@@ -1,0 +1,426 @@
+repo,group,year,venue,label,optimizers,py_files,pos_wd_values
+libo-huang/preprompt,A,2026,KDD,adam_indirect,AdamW SGD,15,0.0005
+EMLS-ICTCAS/P2IOD,A,2026,CVPR,adamw_only,AdamW SGD,1249,0.0001
+Frank-lilinjie/CVPR26-QKD,A,2026,CVPR,adam_wd_variable,Adam AdamW SGD,14,0.0005 0.005
+scarlet0703/EWC-DR,A,2026,CVPR,adam_no_wd,Adam SGD,29,0.0002
+yfqi/lifelong_mlr_ifa,A,2026,CVPR,other,,88,0.1
+AldrinLake/Dual-E,A,2026,CVPR,no_code,,0,
+Nicolas1203/continual_distillation,A,2026,CVPR,adam_no_wd,Adam AdamW,25,0.01
+zjrzjrz/RSIAT,A,2026,CVPR,adamw_only,AdamW SGD,15,2.33108e-07 5.92983e-07 1.0712e-06 3.42558e-06 2.04168e-05 0.000171408
+Zi-Jian-Gao/MaDQ,A,2026,CVPR,adamw_only,AdamW,29,0.05
+YonseiML/dpw,A,2026,CVPR,sgd_only,SGD,32,
+xwangrs/PACTCVPR26,A,2026,CVPR,no_code,,0,
+laymond1/cpsCODA-Prompt,A,2026,CVPR,no_code,,0,
+YvoGao/TAPE,A,2026,CVPR,adam_no_wd,Adam SGD,23,0.2
+zyt95579/PDP_IOD,A,2026,CVPR,adamw_only,AdamW,22,0.0001
+savadikarc/cheem,A,2026,CVPR,other,,41,
+aup520/FS_CAT,A,2026,CVPR,adam_wd_var_zero,Adam SGD,13,
+zhwhu/CCA-CL,A,2026,CVPR,adamw_only,AdamW SGD,21,0.05
+jingema99/TAL,A,2026,CVPR,adam_no_wd,Adam SGD,32,0.0002
+Wangwang-Jia/GOD,A,2026,CVPR,sgd_only,SGD,14,0.0002
+ZhouKanglei/BriMA,A,2026,CVPR,adam_wd_unresolved,Adam,18,
+ouycc/Spectral_MoE,A,2026,CVPR,no_code,,0,
+Minhchuyentoancbn/SMoPE,A,2026,ICLR,adam_no_wd,Adam AdamW,15,
+Red-Hat-AI-Innovation-Team/mini_trainer,A,2026,ICLR,adamw_only,AdamW SGD,61,
+Continue-Edge-AI-Lab/ProNC,A,2026,ICLR,other,,100,
+zihuanqiu/NUFILT,A,2026,ICLR,adam_wd_var_zero,Adam AdamW SGD,226,
+Surrey-UP-Lab/MERGETUNE,A,2026,ICLR,adam_wd_unresolved,Adam AdamW RAdam RMSprop SGD,151,
+YutingLi0606/Idempotent-Continual-Learning,A,2026,ICLR,sgd_only,SGD,92,
+wire-wqz/ConCM,A,2026,ICLR,sgd_only,SGD,22,
+yan4xi1/HippoTune,A,2026,ICLR,adam_indirect,Adam SGD,118,0.0002
+gfyddha/Fly-CL,A,2026,ICLR,other,,4,
+HXuSz11/BiCyc_ICLR2026,A,2026,ICLR,adam_wd_variable,Adam AdamW SGD,83,0.0005
+AIGNLAI/EDGE,A,2026,ICLR,adam_wd_variable,Adam AdamW SGD,102,0.0002 0.0005 0.005 0.05
+song-zixuan/CoMEM,A,2026,ICLR,other,,157,0.1
+Dongjun0101/Quantized-Gradient-Projection-for-Memory-Efficient-Continual-Learning?tab=readme-ov-file,A,2026,ICLR,no_code,,0,
+MaolinLuo/KeepLoRA,A,2026,ICLR,adamw_only,AdamW SGD,231,0.01
+yaoyz96/low-rank-cl,A,2026,ICLR,adam_wd_variable,Adam AdamW SGD,27,0.0001 0.0005 0.005
+datake/FAME,A,2026,ICLR,adam_no_wd,Adam SGD,66,0.75
+liaoweiduo/CompSLOT,A,2026,ICLR,adam_wd_variable,Adam AdamW SGD,26,0.0002 0.0005 0.005
+zhangzicong518/ConDU,A,2026,ICLR,adamw_only,AdamW,64,
+zhoujiahuan1991/ICLR2026-N2L,A,2026,ICLR,other,,16,
+qhmiao/SplitLoRA,A,2026,ICLR,other,,14,5e-05
+cocogt96/Fed-Duet,A,2026,ICLR,adam_no_wd,Adam AdamW,14,
+AnAppleCore/FlyGCL,A,2026,ICLR,adam_no_wd,Adam SGD,61,
+kellian-cottart/active-continual-learning-bayesianbinn,A,2026,ICML,adam_indirect,,63,3.3e-12 6.4e-12 8e-12 2.2e-09 2.4e-09 2.9e-09 1.1e-08 1.9e-07 5e-07 1e-06 1.46e-06 2.2e-06 5.22e-06 7.8e-06 9.7e-05
+byzhaoAI/VILA,A,2026,ICML,adam_wd_variable,Adam AdamW SGD,52,0.0002 0.0005 0.005 0.05
+LAMDA-CL/ICML2026-AREA,A,2026,ICML,adamw_only,AdamW SGD,18,0.01 0.05
+yhyet/HC_SOINN,A,2026,ICML,adam_wd_variable,Adam AdamW SGD,62,0.0001 0.0005 0.005 0.05
+AnAppleCore/CE4L,A,2026,ICML,adam_wd_variable,Adam AdamW SGD,89,0.0001 0.01
+prinshul/JASCL,A,2026,ICML,adam_wd_literal,Adam AdamW SGD,5876,1e-05 0.0001
+Snowball0823/ECA,A,2026,ICML,adamw_only,AdamW SGD,132,0.05
+XSkill-Agent/XSkill,A,2026,ICML,other,,38,
+GIST-IRR/FWH_COCL,A,2026,ICML,no_code,,0,
+njustkmg/ICML26-GR-LoRA,A,2026,ICML,sgd_only,SGD,21,
+dannis97500/HEDP,A,2026,ICML,sgd_only,SGD,15,0.0002 0.0005
+Legenddddd/HFRC,A,2026,ICML,sgd_only,SGD,12,0.0005
+Artificer-AI-Lab/MoRAM,A,2026,ICML,adamw_only,AdamW,103,
+zygao930/MedCRP-CL,A,2026,ICML,adamw_only,AdamW,7,
+SunGL001/MePo,A,2026,ICML,adam_no_wd,Adam SGD,61,100
+Yangqun123456/SAIM,A,2026,ICML,adamw_only,AdamW,94,0.1
+lihe-maxsize/Lifelong_Unlearning_main,A,2026,ICML,no_code,,0,
+wxr99/HALO_ICML26,A,2026,ICML,adam_wd_variable,Adam AdamW SGD,39,0.0001
+SalesforceAIResearch/PLATE,A,2026,ICML,adamw_only,AdamW,7,
+YaqianZhang/long-term-short-term,A,2026,ICML,adam_wd_variable,Adam SGD,92,1e-05 0.0001
+mail-research/retrospective-feature-estimation,A,2026,ICML,adam_no_wd,Adam,23,
+LAMDA-CL/Prism,A,2026,ICML,other,,163,
+LMMMEng/CaRE,A,2026,ICML,adam_no_wd,Adam AdamW SGD,14,0.0005
+idanshen/Self-Distillation,A,2026,ICML,other,,5,
+antoninbrthn/skill-neologisms,A,2026,ICML,adam_no_wd,Adam,37,
+haodotgu/EBLoRA,A,2026,ICML,other,,102,0.1
+HHHLF/LoDA_ICML2026,A,2026,ICML,adam_wd_variable,Adam SGD,18,0.0005
+WhyDwelledOnAi/continual_Factual_Knowledge_Acquision,A,2026,ICML,other,,28,0.1
+OptMN-Lab/SABER-ICML-2026,A,2026,ICML,adamw_only,AdamW,13,
+chiara-cap/DitHub,A,2025,NeurIPS,other,,219,
+L2dulgi/SIL-C,A,2025,NeurIPS,other,,67,
+zihuanqiu/MINGLE,A,2025,NeurIPS,adam_wd_var_zero,Adam AdamW SGD,223,
+ydn3229/DCFCL,A,2025,NeurIPS,adam_wd_variable,Adam SGD,14,0.001
+qhmiao/P-M-for-Continual-Learning,A,2025,NeurIPS,other,,13,5e-05
+MemEIC/MemEIC,A,2025,NeurIPS,adam_wd_var_zero,Adam AdamW SGD,170,
+wei-cheng777/HRM-PET,A,2025,NeurIPS,adam_indirect,AdamW SGD,29,0.0005
+CL-Coder236/LMSRR,A,2025,NeurIPS,adam_wd_unresolved,Adam SGD,78,
+yrluestc/NeurIPS2025-LEAR,A,2025,NeurIPS,adam_indirect,,142,0.0002
+THUMLP/InternAL,A,2025,NeurIPS,other,,13,0.01
+ASCIIJK/MiN-NeurIPS2025,A,2025,NeurIPS,adam_wd_variable,Adam AdamW SGD,15,0.0005
+Xiaohao-Liu/CMCL,A,2025,NeurIPS,other,,17,
+RuilinTong/PMI-CFS-DFCL,A,2025,NeurIPS,adam_no_wd,Adam AdamW SGD,110,
+Christina200/MoDE-official,A,2025,NeurIPS,other,,9,
+viki760/H-embedding-Guided-Hypernet,A,2025,NeurIPS,no_code,,0,
+JerryWangJun/LLM_CL_SERS,A,2025,NeurIPS,other,,62,
+Fhujinwu/CKA-RL,A,2025,NeurIPS,adam_no_wd,Adam,41,
+tanganke/opcm,A,2025,NeurIPS,adam_wd_variable,Adam AdamW SGD,352,0.01
+linlany/MindtheGap,A,2025,ICCV,adam_no_wd,Adam,12,
+ENJOY-Yin-jiong/PHP,A,2025,ICCV,adam_wd_literal,Adam,30,0.0002
+HaoranChen/Additive-Prompt-Tuning,A,2025,ICCV,other,,15,
+Feliciaxyao/NavMorph,A,2025,ICCV,adamw_only,AdamW,38,
+chenhao-zju/VAMoE,A,2025,ICCV,adam_no_wd,Adam AdamW FusedAdam,21,
+RAIAN08/FG-OrIU,A,2025,ICCV,adam_wd_variable,Adam RMSprop SGD,32,0.05
+Minato-Zackie/SMoLoRA,A,2025,ICCV,other,,111,0.01
+anwarmaxsum/PROL,A,2025,ICCV,adam_wd_var_zero,Adam,16,
+jan-ackermann/cl-splats,A,2025,ICCV,adam_no_wd,Adam,32,
+RL-VIG/DMNSP,A,2025,ICCV,adamw_only,AdamW,25,
+IemProg/QUAD,A,2025,ICCV,adamw_only,AdamW,56,0.01
+tianjiao-j/CCA,A,2025,ICCV,adamw_only,AdamW,21,
+JiahuaDong/HVPL,A,2025,ICCV,other,,93,0.05
+zhoujiahuan1991/ICCV2025-SPRED,A,2025,ICCV,adam_no_wd,Adam SGD,98,0.0001
+Jywsuperman/LGSP,A,2025,ICCV,adam_no_wd,Adam SGD,44,0.0005
+LAMDA-CL/ICCV2025-TUNA,A,2025,ICCV,adam_no_wd,Adam AdamW SGD,14,0.0005
+LAMDA-CL/ICCV25-ENGINE,A,2025,ICCV,adamw_only,AdamW SGD,18,0.05
+NJUyued/USP4SSCL,A,2025,ICCV,sgd_only,SGD,38,
+mapolinario94/CODE-CL,A,2025,ICCV,sgd_only,SGD,19,
+jianghoucheng/NSE,A,2025,ACL,adam_wd_var_zero,Adam SGD,83,
+sutakori/CLoRA,A,2025,ACL,other,,1,
+Ghy0501/HiDe-LLaVA,A,2025,ACL,other,,82,
+Wcxwcxw/GORP,A,2025,ACL,other,,43,16993 22332
+zyzhang11/DGAR,A,2025,ACL,adam_wd_literal,Adam,23,
+viniferagy/MoNIM,A,2025,ACL,adam_no_wd,Adadelta Adagrad Adam Adamax SGD,186,
+WoodScene/Recurrent_KIF,A,2025,ACL,adamw_only,AdamW,20,
+apple/ml-tic-lm,A,2025,ACL,other,,51,0.033
+ZERO-9215/Online-CL-LLMs,A,2025,ICML,other,,73,16993 22332
+fwu11/MACIL,A,2025,ICML,adam_wd_var_zero,Adam SGD,16,
+zhoujiahuan1991/ICML2025-KA-Prompt,A,2025,ICML,adam_no_wd,Adam AdamW,34,
+MaolinLuo/LADA,A,2025,ICML,adamw_only,AdamW,31,
+zhrli324/RLEdit,A,2025,ICML,adam_no_wd,Adam,27,
+lixiangqi707/3D-FLEG,A,2025,ICML,no_code,,0,
+bluecontra/C-CHAIN,A,2025,ICML,adam_no_wd,Adam,28,
+jinpeng0528/SEFE,A,2025,ICML,other,,40,
+fanrena/NSGP-RePRE,A,2025,ICML,adam_no_wd,Adam SGD,2032,
+xingmingyu123456/KnowledgeSwapping,A,2025,ICML,adamw_only,AdamW,155,0.05
+ExplainableML/WikiBigEdit,A,2025,ICML,adam_wd_var_zero,Adam AdamW SGD,226,
+limei0818/BECAME,A,2025,ICML,sgd_only,SGD,36,100
+scut-zx/L3A,A,2025,ICML,adam_no_wd,Adam,19,1e-05 0.0001
+chenzk202212/LwI,A,2025,ICML,adam_no_wd,Adam SGD,33,
+HarveyYi/iDPA,A,2025,ICML,other,,214,0.0001 0.01
+XuankunRong/CAN,A,2025,ICML,no_code,,0,
+zaocan666/ALKN,A,2025,ICML,no_code,,0,
+OSU-NLP-Group/HippoRAG,A,2025,ICML,other,,86,
+RHe502/ICML25-DPCR,A,2025,ICML,sgd_only,SGD,21,
+ml-research/concon,A,2025,ICML,adam_no_wd,Adam,23,
+wxr99/Cut-Replay,A,2025,ICML,adam_wd_variable,Adam AdamW,55,0.0001
+daihao42/VB-CGCD,A,2025,ICML,adamw_only,AdamW,20,
+njustkmg/ICML25-PGM,A,2025,ICML,adam_no_wd,Adam SGD,43,
+JingyangQiao/CoIN,A,2025,ICML,other,Adam,1462,
+FisherCats/CLG-CBM,A,2025,CVPR,adam_no_wd,Adam,44,
+zhenyatian/ILPC,A,2025,CVPR,adam_wd_variable,Adam SGD,45,0.0002
+JiangpengHe/CL-LoRA,A,2025,CVPR,adam_wd_variable,Adam AdamW SGD,15,0.0001 0.0005 0.005
+yifeiacc/BiLoRA,A,2025,CVPR,adam_wd_var_zero,Adam SGD,18,
+MyToumaKazusa/S6MOD,A,2025,CVPR,adam_wd_literal,Adam AdamW SGD,111,0.0001
+Zi-Jian-Gao/Moal,A,2025,CVPR,adamw_only,AdamW SGD,13,0.0005
+qiangzai-lv/RGR-IOD,A,2025,CVPR,sgd_only,SGD,1623,
+Estrella-fugaz/CVPR25-Duct,A,2025,CVPR,sgd_only,SGD,21,0.0005
+dtuzi123/DEMD,A,2025,CVPR,no_code,,0,
+YuhangLiuu/H2ST,A,2025,CVPR,sgd_only,SGD,8,0.0001
+Ethanhuhuhu/KAC,A,2025,CVPR,other,,15,
+beautyremain/SUR-LID,A,2025,CVPR,adam_wd_variable,Adam SGD,6,0.0005
+scarlet0703/LoRA-Sub-DRS,A,2025,CVPR,adam_wd_var_zero,Adam,42,
+huiyiwang01/SEMA-CL,A,2025,CVPR,adam_wd_variable,Adam AdamW SGD,39,0.0005
+yychen016/BiMC,A,2025,CVPR,other,,14,
+lilyht/CREATE,A,2025,CVPR,adam_no_wd,Adam SGD,29,0.0005
+patrickqrim/ProtoDepth,A,2025,CVPR,adam_no_wd,Adam,108,
+YikeYin97/EIR,A,2025,CVPR,other,,36,0.0001
+hankyul2/ViewBatchModel,A,2025,CVPR,other,,82,
+bwnzheng/TagFex_CVPR2025,A,2025,CVPR,other,,37,0.0002 0.0005
+Luo-Jiaming/GIFT_CL,A,2025,CVPR,adamw_only,AdamW,61,
+SooLab/SimCIS,A,2025,CVPR,other,,83,0.05
+qwangcv/SOYO,A,2025,CVPR,sgd_only,SGD,22,0.0002
+AIGNLAI/GDDSG,A,2025,CVPR,sgd_only,SGD,12,
+tf63/ACMap,A,2025,CVPR,adam_wd_variable,Adam AdamW SGD,19,0.0005 0.005
+kx-wu/CVPR2025_AVQACL,A,2025,CVPR,adam_wd_variable,Adam,3,0.0001
+SkyOfBeginning/FedTA_CVPR2025,A,2025,CVPR,adam_wd_literal,Adam,25,
+FuNz-0/One-for-More,A,2025,CVPR,adam_no_wd,Adam AdamW SGD,112,
+Renovamen/CoSTEP,A,2025,CVPR,no_code,,0,
+HaoranChen/Adaptive-Retention-and-Correction-for-Continual-Learning,A,2025,ICLR,adam_wd_variable,Adam AdamW SGD,28,0.0002
+RuilinTong/CSReL-Coreset-CL,A,2025,ICLR,adam_wd_unresolved,Adam SGD,27,
+liangzu/tsvd,A,2025,ICLR,adam_wd_variable,Adam AdamW SGD,31,0.0005 0.005 0.05
+GCYZSL/O3-LLM-UNLEARNING,A,2025,ICLR,adamw_only,AdamW,188,0.01 0.1
+WuYichen-97/SD-Lora-CL,A,2025,ICLR,adam_wd_variable,Adam AdamW SGD,36,0.0002 0.0005 0.005 0.05
+Ze-Yang/ADAPT,A,2025,ICLR,no_code,,0,
+NeurAI-Lab/SARL,A,2025,ICLR,sgd_only,SGD,95,
+zzz47zzz/spurious-forgetting,A,2025,ICLR,adam_no_wd,Adam AdamW,59,0.0005 0.001 0.01
+szc12153/CLDyB,A,2025,ICLR,no_code,,0,
+Gnomy17/STAR_CL,A,2025,ICLR,sgd_only,SGD,137,
+GangweiJiang/FvForgetting,A,2025,ICLR,other,,224,
+aimagelab/mammoth,A,2025,ICLR,adam_wd_variable,Adam AdamW SGD,317,0.0002
+SmallPigPeppa/C-CLIP,A,2025,ICLR,no_code,,0,
+hongjoon0805/Reset-Distill,A,2025,ICLR,adam_no_wd,Adam,220,
+adymaharana/adapt-inf,A,2025,ICLR,other,,66,
+ajozefiak/SelfNormalizedResets,A,2025,ICLR,other,,14,
+wang-qiuchen/PseDet,A,2025,ICLR,other,,437,
+seungyoon-woo/MCL-NF,A,2025,ICLR,adam_no_wd,Adam,25,
+anwarmaxsum/LEAPGEN,A,2025,ICLR,adam_wd_variable,Adam,30,0.0005
+kangzhiq/MISA,A,2025,ICLR,adam_no_wd,Adam SGD,48,100
+ZhouKanglei/ASAL_CVQA,A,2025,VR-TVCG,adam_wd_variable,Adam,47,1e-07
+Sperimental3/CHARON,A,2024,ICPR,adam_no_wd,Adam AdamW SGD,85,
+Dacaidi/LRFR,A,2024,ICASSP,other,,30,100
+Zi-Jian-Gao/Maintaining-Fairness-in-LKD-for-CIL,A,2024,AAAI,adam_no_wd,Adam SGD,34,
+Zi-Jian-Gao/Stabilizing-Zero-Shot-Prediction-ZAF,A,2024,NeurIPS,adamw_only,AdamW,20,0.05
+CHEN-YIZHU/GACL,A,2024,NeurIPS,adam_no_wd,Adam RAdam SGD,30,100
+weiguoPian/ContAV-Sep_NeurIPS2024,A,2024,NeurIPS,adam_no_wd,Adam AdamW,16,0.0001
+liuyuchen-cz/F-OAL,A,2024,NeurIPS,adam_wd_var_zero,Adam SGD,75,
+ZhangLab-DeepNeuroCogLab/CSEGG,A,2024,NeurIPS,adam_wd_variable,Adam AdamW SGD,449,0.0005
+wxr99/Forgetting-Ignorance-or-Myopia-Revisiting-Key-Challenges-in-Online-Continual-Learning,A,2024,NeurIPS,other,,11,0.0005
+EMLS-ICTCAS/CLFD,A,2024,NeurIPS,adam_no_wd,Adam SGD,169,
+perceivelab/SER,A,2024,NeurIPS,adam_wd_unresolved,Adam RMSprop SGD,48,
+Jinec98/PCoTTA,A,2024,NeurIPS,no_code,,0,
+linghan1997/Regression-based-Analytic-Incremental-Learning,A,2024,NeurIPS,other,,23,
+mala-lab/TPP,A,2024,NeurIPS,adam_wd_literal,Adam,23,0.0005
+WanNaa/C-Flat,A,2024,NeurIPS,sgd_only,SGD,33,0.0002 0.0005
+cruiseresearchgroup/ViLCo,A,2024,NeurIPS,adamw_only,AdamW SGD,148,0.005 0.05
+Yanyi-Zhang/CompILer,A,2024,NeurIPS,other,,14,
+grypesc/AdaGauss,A,2024,NeurIPS,adam_wd_variable,Adam AdamW SGD,79,0.0005
+drimpossible/RanDumb,A,2024,NeurIPS,other,,4,
+Minhchuyentoancbn/MoE_PromptCL,A,2024,NeurIPS,adam_indirect,AdamW SGD,45,0.0005
+MIFA-Lab/SAFE,A,2024,NeurIPS,sgd_only,SGD,13,
+ybseo-ac/TAALM,A,2024,NeurIPS,adamw_only,AdamW,19,
+fanyan0411/PsHD,A,2024,NeurIPS,adam_wd_unresolved,Adam SGD,45,
+jiaolifengmi/VQ-Prompt,A,2024,NeurIPS,adam_no_wd,Adam AdamW,15,
+srvCodes/clap4clip,A,2024,NeurIPS,sgd_only,SGD,44,
+Arvin0313/Mecoin-GFSCIL,A,2024,NeurIPS,adam_wd_variable,Adam SGD,15,0.0005
+botcs/label-delay-exp,A,2024,NeurIPS,sgd_only,SGD,108,
+zugexiaodui/VPTinNSforCL,A,2024,NeurIPS,other,,15,5e-05
+hanxiaoxue114/TACO,A,2024,NeurIPS,other,,18,
+Jillian555/GSIP,A,2024,NeurIPS,adam_wd_literal,Adam,34,0.0005
+mashijie1028/Happy-CGCD,A,2024,NeurIPS,sgd_only,SGD,30,5e-05
+ZhouKanglei/MAGR_CAQA,A,2024,ECCV,adam_wd_variable,Adam,95,1e-05
+zhengyuan-xie/ECCV24_NeST,A,2024,ECCV24,sgd_only,SGD,34,0.0001
+linlany/RAPF,A,2024,ECCV24,adam_no_wd,Adam,5,
+iSEE-Laboratory/BPF,A,2024,ECCV24,sgd_only,SGD,131,0.0001
+iSEE-Laboratory/Revisting_FSCIL,A,2024,ECCV24,adam_wd_variable,Adam AdamW SGD,57,0.0005 0.05
+KHU-AGI/VIL,A,2024,ECCV24,other,,9,
+nianticlabs/acezero,A,2024,ECCV24,adamw_only,AdamW,62,
+RoadoneP/ECCV2024_MBS,A,2024,ECCV24,sgd_only,SGD,21,
+dota-109/Web-WILSS,A,2024,ECCV24,sgd_only,SGD,40,0.0001
+cr8br0ze/DiffClass-Code,A,2024,ECCV24,no_code,,0,
+Ghy0501/PILoRA,A,2024,ECCV24,adam_no_wd,Adam,19,
+DawnLIU35/FSCIL-ASP,A,2024,ECCV24,adamw_only,AdamW SGD,13,0.0005 0.005
+Fischer-Tom/iNeMo,A,2024,ECCV24,adam_wd_unresolved,Adam,18,
+ANDYZAQ/BARM,A,2024,ECCV24,sgd_only,SGD,31,0.0001
+MayYoY/rPPGDIL,A,2024,ECCV24,adam_wd_unresolved,Adam,33,
+grypesc/CAMP,A,2024,ECCV24,adamw_only,AdamW SGD,44,
+ErumMushtaq/CroMo-Mixup,A,2024,ECCV24,adamw_only,AdamW LARS SGD,77,0.0001
+lloongx/DIKI,A,2024,ECCV24,sgd_only,SGD,30,
+z1358/OBAO,A,2024,ECCV24,adam_wd_var_zero,Adam SGD,52,
+danielm1405/sl-vs-ssl-cl,A,2024,ECCV24,other,,73,1e-05 0.0001
+chu0802/SnD,A,2024,ECCV24,adamw_only,AdamW,23,0.0005
+HaoranChen/PromptFusion,A,2024,ECCV24,adamw_only,AdamW,10,0.0001 0.001 0.01
+GauravBh1010tt/MD-DETR,A,2024,ECCV24,adamw_only,AdamW,22,0.0001
+alviur/ldc,A,2024,ECCV24,adam_no_wd,Adam SGD,24,
+jinglin-liang/DDDR,A,2024,ECCV24,adam_no_wd,Adam AdamW SGD,58,
+danielm1405/magmax,A,2024,ECCV24,adamw_only,AdamW,37,0.1
+jessemelpolio/AnytimeCL,A,2024,ECCV24,adam_no_wd,Adam AdamW SGD,35,0.05
+IemProg/CoFiMA,A,2024,ECCV24,sgd_only,SGD,24,
+longrongyang/RCS-Prompt,A,2024,ECCV24,adam_indirect,Adam AdamW SGD,52,0.0005
+alichr/C3PR,A,2024,ECCV24,no_code,,0,
+JungHunOh/CLOSER_ECCV2024,A,2024,ECCV24,sgd_only,SGD,13,0.0005
+xwangrs/Approximation_FSCIL-ECCV2024,A,2024,ECCV24,adamw_only,AdamW SGD,55,0.0005
+myz-ah/AwoForget,A,2024,ECCV24,no_code,,0,
+aminebdj/OpenDistill3D,A,2024,ECCV24,other,,77,
+jinyi-yoon/Pick-a-back,A,2024,ECCV24,adam_no_wd,Adam SGD,46,4e-05
+CUHK-AIM-Group/CLIFF,A,2024,ECCV24,sgd_only,SGD,64,
+KHU-AGI/OCGCD,A,2024,ECCV24,adamw_only,AdamW,38,0.0001
+zqiao11/TSCIL,A,2024,KDD24,adam_wd_var_zero,Adam SGD,74,
+bwnzheng/MRFA_ICML2024,A,2024,ICML24,adam_no_wd,Adam SGD,25,
+soochan-lee/SB-MCL,A,2024,ICML24,other,,40,
+Nicolas1203/mkd_ocl,A,2024,ICML24,adam_wd_literal,Adam SGD,73,0.0001
+G-JWLEE/STELLA_code,A,2024,ICML24,adam_indirect,SGD,89,0.001
+vihan-lakshman/diminishing-returns-wide-continual-learning,A,2024,ICML24,sgd_only,SGD,3,
+Zoilsen/Comp-FSCIL,A,2024,ICML24,sgd_only,SGD,17,0.0005
+raymondw2/seq-wm,A,2024,ICML24,no_code,,0,
+NeurAI-Lab/DARE,A,2024,ICML24,adam_no_wd,Adam SGD,165,
+piaohongming/Powder,A,2024,ICML24,adam_wd_literal,Adam SGD,68,5e-05 0.0001
+jordangong/CoMasTRe,A,2024,CVPR,no_code,,0,
+liangyanshuo/InfLoRA,A,2024,CVPR,adam_wd_variable,Adam SGD,50,0.001
+HAIV-Lab/SSIAT,A,2024,CVPR,adamw_only,AdamW SGD,19,0.0005 0.05
+P0werWeirdo/TagFCL,A,2024,CVPR,adam_no_wd,Adam SGD,18,
+PKU-ICST-MIPL/C2R,A,2024,CVPR,no_code,,0,
+HaitaoWen/CLearning,A,2024,CVPR,sgd_only,SGD,62,
+tmtuan1307/lander,A,2024,CVPR,adam_no_wd,Adam SGD,25,0.0005
+BurakGurbuz97/NICE,A,2024,CVPR,other,,10,
+zhoujiahuan1991/CVPR2024-FCS,A,2024,CVPR,adam_wd_variable,Adam SGD,19,0.0002
+why19991/InSeg,A,2024,CVPR,other,,17,
+DoubleClass/GMM,A,2024,CVPR,adamw_only,AdamW,48,0.05
+scok30/tass,A,2024,CVPR,adam_wd_literal,Adam,21,
+isCDX2/DYSON,A,2024,CVPR,adam_wd_variable,Adam,9,5e-06
+JiazuoYu/MoE-Adapters4CL,A,2024,CVPR,adam_wd_literal,Adam AdamW,94,
+yeerwen/MedCoSS,A,2024,CVPR,adam_wd_variable,Adam AdamW SGD,1660,3e-05 0.0005 0.05
+clovaai/ECLIPSE,A,2024,CVPR,other,,86,0.05
+dtuzi123/DCM,A,2024,CVPR,adam_no_wd,Adam AdamW SGD,113,
+maorong-wang/CCL-DC,A,2024,CVPR,adam_wd_literal,Adam AdamW SGD,91,0.0001
+yonseivnl/earlt,A,2024,CVPR,no_code,,0,
+Zhanxin-Gao/CPrompt,A,2024,CVPR,sgd_only,SGD,15,0.0005
+dipamgoswami/ADC,A,2024,CVPR,sgd_only,SGD,22,
+CVIR/ConvPrompt,A,2024,CVPR,adam_wd_variable,Adam SGD,24,0.0005
+sun-hailong/CVPR24-Ease,A,2024,CVPR,adam_wd_variable,Adam AdamW SGD,12,0.0005 0.005
+KHU-AGI/PriViLege,A,2024,CVPR,adam_no_wd,Adam SGD,40,0.0005
+AnAppleCore/MOSE,A,2024,CVPR,adam_wd_variable,Adam,24,0.0001
+simomagi/elastic_feature_consolidation,A,2024,ICLR,adam_wd_unresolved,Adam SGD,26,
+linhaowei1/TPL,A,2024,ICLR,sgd_only,SGD,15,
+michalzajac-ml/pec,A,2024,ICLR,adam_no_wd,Adam,53,
+microsoft/LMOps,A,2024,ICLR,adam_wd_variable,Adadelta Adagrad Adam AdamW Adamax SGD,6143,1e-06 0.0001 0.001 0.01 0.1
+snumprlab/cl-alfred,A,2024,ICLR,adam_no_wd,Adam RAdam SGD,67,100
+pkuxmq/HLOP-SNN,A,2024,ICLR,adam_no_wd,Adam SGD,33,
+JingyangQiao/prompt-gradient-projection,A,2024,ICLR,adam_indirect,SGD,50,0.0002
+grypesc/SEED,A,2024,ICLR,adam_wd_variable,Adam AdamW SGD,72,0.0001 0.0005 0.001
+libo-huang/eTag,A,2024,AAAI,adam_wd_variable,Adam,16,0.0002
+MIV-XJTU/EvoPrompt,A,2024,AAAI,adam_wd_variable,Adam AdamW SGD,86,1e-06 1e-05 5e-05 0.0001 0.0002 0.0005
+Lsabetta/MIND,A,2024,AAAI,adamw_only,AdamW,20,
+fszatkowski/cl-teacher-adaptation,A,2024,WACV,sgd_only,SGD,74,0.0002
+Wang-ML-Lab/unified-continual-learning,A,2023,NeurIPS,adam_no_wd,Adam,38,
+MachineLearningBCAM/IMRCs-for-incremental-learning-NeurIPS-2023,A,2023,NeurIPS,other,,6,
+k-gyuhak/CLOOD,A,2023,ICML,sgd_only,SGD,23,
+Jin0316/GrowBrain,A,2023,ICCV,adam_no_wd,Adam SGD,11,
+muzairkhattak/PromptSRC,A,2023,ICCV,other,,33,
+ShiWuxuan/PRAKA,A,2023,ICCV,adam_wd_literal,Adam,15,
+tianyu139/tangent-model-composition,A,2023,ICCV,adamw_only,AdamW SGD,19,
+KevinLight831/CTP,A,2023,ICCV,adamw_only,AdamW SGD,28,0.05
+TamashaM/NAPA-VQ,A,2023,ICCV,adam_wd_literal,Adam SGD,17,
+stoneMo/CIGN,A,2023,ICCV,adam_wd_var_zero,Adam SGD,7,
+drimpossible/EvalOCL,A,2023,ICCV,sgd_only,SGD,7,0.0001
+moonjunyyy/si-blurry,A,2023,ICCV,adam_no_wd,Adam RAdam SGD,33,100
+Thunderbeee/ZSCL,A,2023,ICCV,adamw_only,AdamW,92,0.1 1
+weiguoPian/AV-CIL_ICCV2023,A,2023,ICCV,adam_wd_variable,Adam,20,0.0001
+CVIR/contracon,A,2023,ICCV,adamw_only,AdamW SGD,31,
+JiahuaDong/HFC,A,2023,ICCV,adamw_only,AdamW SGD,9,
+YuyangSunshine/ABR_IOD,A,2023,ICCV,sgd_only,SGD,123,0.0001
+simplify23/MRN,A,2023,ICCV,adam_no_wd,Adadelta Adam SGD,33,
+gyhandy/Channel-wise-Lightweight-Reprogramming,A,2023,ICCV,adam_no_wd,Adam,9,
+GengDavid/SLCA,A,2023,ICCV,sgd_only,SGD,24,0.0005
+weilllllls/OnPro,A,2023,ICCV,adam_wd_literal,Adam,14,
+drimpossible/BudgetCL,A,2023,CVPR,adam_no_wd,Adam SGD,11,
+gydpku/GSA,A,2023,CVPR,adam_wd_literal,Adam,13,
+SunWenJu123/BMKP,A,2023,CVPR,sgd_only,SGD,40,
+feifeiobama/InfluenceCL,A,2023,CVPR,adam_no_wd,Adam SGD,77,
+dhanajitb/petal,A,2023,CVPR,adam_wd_var_zero,Adam SGD,56,
+FelixHuiweiLin/PCR,A,2023,CVPR,adam_wd_var_zero,Adam SGD,62,
+zysong0113/SAVC,A,2023,CVPR,adam_no_wd,Adam SGD,21,0.0005
+yaoyao-liu/CL-DETR,A,2023,CVPR,adamw_only,AdamW SGD,37,0.0001
+GT-RIPL/CODA-Prompt,A,2023,CVPR,other,,14,
+xfflzl/CIM-CIL,A,2023,CVPR,adam_wd_unresolved,Adam SGD,32,
+eric11220/pretrained-models-in-CL,A,2023,WACV,adam_wd_var_zero,Adam SGD,63,
+NeurAI-Lab/SCoMMER,A,2023,AAAI,sgd_only,SGD,71,
+Hongbin98/ProCA,A,2022,ECCV,sgd_only,SGD,16,
+k-gyuhak/WPTP,A,2022,NeurIPS,adam_wd_variable,Adam RMSprop SGD,34,0.0001
+zoilsen/clom,A,2022,NeurIPS,sgd_only,SGD,19,0.0005
+GLAMOR-USC/CLiMB,A,2022,NeurIPS,adamw_only,AdamW,47,
+sharathraparthy/polynomial-mixing-times,A,2022,NeurIPS,other,,12,
+sssunqing/example_influence_cl,A,2022,NeurIPS,other,,5,
+aimagelab/lider,A,2022,NeurIPS,sgd_only,SGD,45,1e-06
+QueuQ/CGLB,A,2022,NeurIPS,adam_wd_variable,Adam,40,0.0005
+lywang3081/CoSCL,A,2022,ECCV,adam_no_wd,Adam SGD,212,
+google-research/l2p,A,2022,ECCV,adam_wd_unresolved,Adam,25,
+Julien-pour/Dynamic-Sparse-Distributed-Memory,A,2022,ECCV,other,,1,
+ashok-arjun/CSCCT,A,2022,ECCV,sgd_only,SGD,25,
+G-U-N/ECCV22-FOSTER,A,2022,ECCV,sgd_only,SGD,20,0.0005
+jianzhangcs/r-dfcil,A,2022,ECCV,sgd_only,SGD,5,0.0001 0.0002 0.0005
+mbosc/twf,A,2022,ECCV,sgd_only,SGD,43,
+UIC-Liu-Lab/CPT,A,2022,EMNLP,adamw_only,AdamW,15,0.01
+zhoudw-zdw/TPAMI-Limit,A,2022,TPAMI,sgd_only,SGD,23,0.0005
+aimagelab/CSSL,A,2022,PRL,adam_no_wd,Adam SGD,35,
+DonkeyShot21/cassle,A,2022,CVPR,other,,62,1e-06 1e-05 0.0001
+JosephKJ/ELI,A,2022,CVPR,sgd_only,RMSprop SGD,229,
+zju-vipa/MEAT-TIL,A,2022,CVPR,adam_no_wd,Adadelta Adam AdamP AdamW FusedAdam RAdam RMSprop SGD SGDP,8,0.05
+DQiaole/ZITS_inpainting,A,2022,CVPR,adam_no_wd,Adam AdamW,56,
+Yujun-Shi/CwD,A,2022,CVPR,sgd_only,SGD,40,
+zhoudw-zdw/CVPR22-Fact,A,2022,CVPR,sgd_only,SGD,24,0.0005
+conditionWang/FCIL,A,2022,CVPR,sgd_only,SGD,11,
+k-gyuhak/MORE,A,2022,CoLLAs,adam_no_wd,Adam SGD,37,
+BruceQFWang/learngene,A,2022,AAAI,sgd_only,SGD,17,
+JosephKJ/iOD,A,2021,TPAMI,sgd_only,SGD,195,
+dongnana777/Bridging-Non-Co-occurrence,A,2021,"NeurIPS,",adam_no_wd,Adam SGD,84,0.0001
+ZixuanKe/PyContinual,A,2021,"EMNLP,",adam_no_wd,Adam SGD,133,
+JosephKJ/OWOD,A,2021,"CVPR,",adam_no_wd,Adam SGD,304,
+Impression2805/CVPR21_PASS,A,2021,"CVPR,",adam_wd_literal,Adam SGD,14,
+bigdata-inha/Split-and-Bridge,A,2021,"AAAI,",sgd_only,SGD,25,0.0005
+hastings24/rethinking_er,A,2020,"ICPR,",sgd_only,SGD,41,
+ZixuanKe/CAT,A,2020,NeurIPS,adam_wd_var_zero,Adadelta Adagrad Adam RMSprop SGD,429,
+facebookresearch/Adversarial-Continual-Learning,A,2020,ECCV,sgd_only,SGD,26,
+tyler-hayes/REMIND,A,2020,ECCV,sgd_only,SGD,41,1e-05 0.0001
+arthurdouillard/incremental_learning.pytorch,A,2020,ECCV,adam_wd_variable,Adam AdamW SGD,77,1e-06 1e-05 5e-05 0.0001 0.0002 0.0005
+ZixuanKe/LifelongSentClass,A,2020,ECML-PKDD,sgd_only,SGD,51,
+yulu0724/SDC-IL,A,2020,CVPR,adam_wd_variable,Adam,52,0.0002
+brjathu/iTAML,A,2020,CVPR,adam_no_wd,Adam RAdam SGD,29,
+yaoyao-liu/mnemonics,A,2020,CVPR,sgd_only,SGD,65,
+GMvandeVen/brain-inspired-replay,A,2020,Natrue Communications,adam_no_wd,Adam,43,
+uvm-neurobotics-lab/ANML,A,2020,ECAI,adam_no_wd,Adam,16,
+ivclab/CPG,A,2019,NeurIPS,adam_no_wd,Adam SGD,29,4e-05
+ivclab/PAE,A,2019,ICMR,adam_indirect,,60,0.0005
+Khurramjaved96/mrcl,A,2019,NeurIPS,adam_no_wd,Adam SGD,41,
+beijixiong3510/OWM,A,2019,Nature Machine Intelligence,sgd_only,SGD,29,
+wuyuebupt/LargeScaleIncrementalLearning,A,2019,CVPR,other,,4,
+hshustc/CVPR19_Incremental_Learning,A,2019,CVPR,sgd_only,SGD,30,
+facebookresearch/agem,A,2019,ICLR,other,,15,
+mattriemer/mer,A,2019,ICLR,sgd_only,SGD,15,
+xujinfan/Reinforced-Continual-Learning,A,2018,NIPS,other,,4,
+xialeiliu/RotateNetworks,A,2018,ICPR,other,,16,
+TonyPod/ESGR,A,2018,BMVC,other,,39,
+fmcp/EndToEndIncrementalLearning,A,2018,ECCV,no_code,,0,
+arunmallya/piggyback,A,2018,ECCV,adam_no_wd,Adam SGD,10,
+rahafaljundi/MAS-Memory-Aware-Synapses,A,2018,ECCV,sgd_only,SGD,17,
+arunmallya/packnet,A,2018,CVPR,sgd_only,SGD,6,0.0005
+joansj/hat,A,2018,ICML,sgd_only,SGD,34,
+ariseff/overcoming-catastrophic,A,2017,PNAS,other,,2,
+stokesj/EWC,A,2017,PNAS,other,,4,
+ganguli-lab/pathint,A,2017,ICML,adam_no_wd,Adam,11,
+facebookresearch/GradientEpisodicMemory,A,2017,NIPS,sgd_only,SGD,16,
+srebuffi/iCaRL,A,2017,CVPR,other,,9,
+kuc2477/pytorch-deep-generative-replay,A,2017,NIPS,adam_wd_variable,Adam,9,1e-05
+btjhjeon/IMM_tensorflow,A,2017,NIPS,other,,10,
+lizhitwo/LearningWithoutForgetting,A,2016,ECCV,other,,2,
+sahagobinda/GPM,B,,,sgd_only,SGD,8,
+RAIVNLab/supsup,B,,,adam_wd_variable,Adam RMSprop SGD,50,0.0001
+moskomule/ewc.pytorch,B,,,sgd_only,SGD,3,
+GMvandeVen/continual-learning,B,,,adam_no_wd,Adam SGD,60,
+chrhenning/hypercl,B,,,adam_wd_var_zero,Adadelta Adagrad Adam RMSprop SGD,74,
+mmasana/FACIL,B,,,sgd_only,SGD,61,
+NeurAI-Lab/CLS-ER,B,,,sgd_only,SGD,60,
+Rhyssiyan/DER-ClassIL.pytorch,B,,,adam_wd_variable,Adam SGD,32,0.0005
+drimpossible/GDumb,B,,,sgd_only,SGD,16,1e-06
+chaht01/Co2L,B,,,sgd_only,SGD,11,0.0001
+ShipengWang/Adam-NSCL,B,,,other,,22,100
+sangwon79/AGS-CL,B,,,adam_no_wd,Adam SGD,53,
+csm9493/UCL,B,,,adam_no_wd,Adam SGD,46,
+Liuy8/TRGP,B,,,no_code,,0,
+zhuchen03/OWM,B,,,no_code,,0,
+optimass/Maximally_Interfered_Retrieval,B,,,adam_no_wd,Adam SGD,16,
+ContinualAI/avalanche,B,,,adam_wd_literal,Adam AdamW SGD,417,0.0001
+G-U-N/PyCIL,B,,,adam_wd_variable,Adam AdamW SGD,52,0.0002 0.0005 0.05

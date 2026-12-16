@@ -1,0 +1,93 @@
+repo,venue_year,auto_label,verdict,coupled_wd,where,note
+QueuQ/CGLB,NeurIPS 2022,adam_wd_variable,confirmed,5e-4 (argparse default),NCGL baselines,"Default ILmode=taskIL slices one shared output layer per task; Adam created once with coupled weight_decay; meets the head-erasure trigger (code read Nov 6)"
+mala-lab/TPP,NeurIPS 2024,adam_wd_literal,confirmed,5e-4 (default) / 1e-5 literal,graph CL baselines (CGLB-derived),Reuses CGLB baselines; likely same task-IL slicing (not read)
+Jillian555/GSIP,NeurIPS 2024,adam_wd_literal,confirmed,5e-4,ERGNN baselines (CGLB-derived) + SSM_CaT literals,Reuses CGLB baselines (not read)
+RAIVNLab/supsup,NeurIPS 2020,adam_wd_variable,confirmed,1e-4 (default),main training incl. separate-heads baseline configs,Task-incremental; pre-PyTorch-2.0 code with separate heads: candidate for erasure via zero-tensor grads (not read)
+k-gyuhak/WPTP,NeurIPS 2022,adam_wd_variable,confirmed,1e-4 (default),main training; configs optimizer=adam,SupSup-derived
+Impression2805/CVPR21_PASS,CVPR 2021,adam_wd_literal,confirmed,2e-4 literal,main training,Class-incremental (prototype augmentation)
+ShiWuxuan/PRAKA,ICCV 2023,adam_wd_literal,confirmed,2e-4 literal,main training,PASS-family
+TamashaM/NAPA-VQ,ICCV 2023,adam_wd_literal,confirmed,2e-4 literal,main training,PASS-family
+scok30/tass,CVPR 2024,adam_wd_literal,confirmed,2e-4 literal,main training,PASS-family
+G-U-N/PyCIL,library,adam_wd_variable,confirmed,2e-4 (exps/il2a.json),IL2A / PASS / SSRE implementations,Library default methods SGD; these three use coupled Adam
+zhoujiahuan1991/CVPR2024-FCS,CVPR 2024,adam_wd_variable,confirmed,2e-4 (configs),main method,
+zhenyatian/ILPC,CVPR 2025,adam_wd_variable,confirmed,2e-4 (default),MEMO-based training,
+yulu0724/SDC-IL,CVPR 2020,adam_wd_variable,confirmed,2e-4 (default),main training,
+libo-huang/eTag,AAAI 2024,adam_wd_variable,confirmed,2e-4 (default),main training,
+weiguoPian/AV-CIL_ICCV2023,ICCV 2023,adam_wd_variable,confirmed,1e-4 (default and scripts),all methods incl. LwF / iCaRL baselines,
+weilllllls/OnPro,ICCV 2023,adam_wd_literal,confirmed,1e-4 literal,main training,Online CL
+gydpku/GSA,CVPR 2023,adam_wd_literal,confirmed,1e-4 literal,main training,Online CL
+AnAppleCore/MOSE,CVPR 2024,adam_wd_variable,confirmed,1e-4 (default),main training,Online CL
+Nicolas1203/mkd_ocl,ICML 2024,adam_wd_literal,confirmed,1e-4 (literal OCM; configs),baselines and configs with optim=Adam,Online CL
+wxr99/HALO_ICML26,ICML 2026,adam_wd_variable,confirmed,1e-4 (configs with optimizer=Adam),main training,
+wxr99/Cut-Replay,ICML 2025,adam_wd_variable,confirmed,1e-4 (configs),head-only Adam (backbone Adam uses wd 0),Multi-label incremental
+kx-wu/CVPR2025_AVQACL,CVPR 2025,adam_wd_variable,confirmed,1e-4 (default),main training,
+prinshul/JASCL,ICML 2026,adam_wd_literal,confirmed,1e-4 / 4e-5 literal,segmentation training scripts,
+beautyremain/SUR-LID,CVPR 2025,adam_wd_variable,confirmed,5e-4 (config optimizer.type=adam),main training,
+yaoyz96/low-rank-cl,ICLR 2026,adam_wd_variable,confirmed,5e-3 (baseline config with optimizer=adam),baseline configs,
+ydn3229/DCFCL,NeurIPS 2025,adam_wd_variable,confirmed,1e-3 (default),classifier and alpha optimizers,Federated CL
+SkyOfBeginning/FedTA_CVPR2025,CVPR 2025,adam_wd_literal,confirmed,1e-3 literal,ViT / model / head optimizers,Federated CL
+ivclab/PAE,ICMR 2019,adam_indirect,confirmed,5e-4 (scripts with optimizer=ADAM),main training (TensorFlow L2 term),
+ENJOY-Yin-jiong/PHP,ICCV 2025,adam_wd_literal,confirmed (small),1e-5 literal,main learner,
+zyzhang11/DGAR,ACL 2025,adam_wd_literal,confirmed (small),1e-5 literal,main training,
+ZhouKanglei/MAGR_CAQA,ECCV 2024,adam_wd_variable,confirmed (small),1e-5 (configs),main training,
+kuc2477/pytorch-deep-generative-replay,NIPS 2017,adam_wd_variable,confirmed (small),1e-5 (default),solver and generator,Unofficial implementation
+isCDX2/DYSON,CVPR 2024,adam_wd_variable,confirmed (small),5e-6 (default),mirror parameters,
+ZhouKanglei/ASAL_CVQA,VR-TVCG 2025,adam_wd_variable,confirmed (small),1e-7 (configs),main training,
+JiazuoYu/MoE-Adapters4CL,CVPR 2024,adam_wd_literal,confirmed (auxiliary),1e-4 literal,autoencoder selector only,Main CL training does not use it
+Frank-lilinjie/CVPR26-QKD,CVPR 2026,adam_wd_variable,likely,5e-4 (configs),separate Adam for quantum parameters,Main optimizer SGD
+liaoweiduo/CompSLOT,ICLR 2026,adam_wd_variable,likely,5e-3 (configs),slot learner Adam,Configs set optimizer=sgd for the backbone
+libo-huang/preprompt,KDD 2026,adam_indirect,unclear,0 or 5e-4,timm create_optimizer,Two weight-decay arguments; cannot tell which reaches Adam
+ZhouKanglei/BriMA,CVPR 2026,adam_wd_unresolved,unclear,unresolved,Mammoth-style Adam for all methods,Value not found in repo
+Surrey-UP-Lab/MERGETUNE,ICLR 2026,adam_wd_unresolved,unclear,unresolved,Dassl build_optimizer,Dassl default is SGD
+HXuSz11/BiCyc_ICLR2026,ICLR 2026,adam_wd_variable,unclear,5e-4 (scripts),SDC baseline uses Adam; main method optimizer unknown,
+AIGNLAI/EDGE,ICLR 2026,adam_wd_variable,unclear,configs,PILOT-derived L2P / DualPrompt / CODA baselines,Own method configs use SGD
+kellian-cottart/active-continual-learning-bayesianbinn,ICML 2026,adam_indirect,unclear,small,configs,
+byzhaoAI/VILA,ICML 2026,adam_wd_variable,unclear,configs,PILOT-derived baselines,Own method configs use SGD
+yhyet/HC_SOINN,ICML 2026,adam_wd_variable,unclear,configs,PILOT-derived baselines,Own method configs use SGD
+AnAppleCore/CE4L,ICML 2026,adam_wd_variable,unclear,1e-4 (default),some scripts,Shown configs select SGD
+HHHLF/LoDA_ICML2026,ICML 2026,adam_wd_variable,unclear,5e-4 (configs),dlora Adam path,Configs set optim=sgd
+tanganke/opcm,NeurIPS 2025,adam_wd_variable,unclear,unresolved,continual CLIP fine-tuning,Positive values belong to unrelated LM configs
+RAIAN08/FG-OrIU,ICCV 2025,adam_wd_variable,unclear,unresolved,CL forgetting scripts,
+HaoranChen/Adaptive-Retention-and-Correction-for-Continual-Learning,ICLR 2025,adam_wd_variable,unclear,configs,L2P / DualPrompt / CODA configs use Adam,Their weight decay not shown
+ZhangLab-DeepNeuroCogLab/CSEGG,NeurIPS 2024,adam_wd_variable,unclear,5e-4,cvpods optimizer builder,Default optimizer likely SGD
+perceivelab/SER,NeurIPS 2024,adam_wd_unresolved,unclear,unresolved,auxiliary saliency branch,
+grypesc/AdaGauss,NeurIPS 2024,adam_wd_variable,unclear,5e-4 (scripts),SDC baseline uses Adam,
+fanyan0411/PsHD,NeurIPS 2024,adam_wd_unresolved,unclear,unresolved,PyCIL-derived IL2A / PASS / SSRE,
+Fischer-Tom/iNeMo,ECCV 2024,adam_wd_unresolved,unclear,unresolved,trainer,
+MayYoY/rPPGDIL,ECCV 2024,adam_wd_unresolved,unclear,unresolved,runner,
+G-JWLEE/STELLA_code,ICML 2024,adam_indirect,unclear,unresolved,configs select adam,
+liangyanshuo/InfLoRA,CVPR 2024,adam_wd_variable,unclear,unresolved,configs select adam,Weight decay of the adam configs not shown
+simomagi/elastic_feature_consolidation,ICLR 2024,adam_wd_unresolved,unclear,unresolved,OptimizerManager,
+microsoft/LMOps,ICLR 2024,adam_wd_variable,unclear,1e-2,LM data-selection trainer,Large multi-project repo; CL relevance unclear
+grypesc/SEED,ICLR 2024,adam_wd_variable,unclear,5e-4 (scripts),SDC baseline uses Adam,
+MIV-XJTU/EvoPrompt,AAAI 2024,adam_wd_variable,unclear,unresolved,configs select adam,
+xfflzl/CIM-CIL,CVPR 2023,adam_wd_unresolved,unclear,unresolved,mask parameters,
+yan4xi1/HippoTune,ICLR 2026,adam_indirect,not affected,0,Mammoth-based; optim_wd default 0,
+YaqianZhang/long-term-short-term,ICML 2026,adam_wd_variable,not affected,,configs select SGD,
+wei-cheng777/HRM-PET,NeurIPS 2025,adam_indirect,not affected,0,prompt configs weight decay 0,
+CL-Coder236/LMSRR,NeurIPS 2025,adam_wd_unresolved,not affected,0,Mammoth optim_wd default 0,
+yrluestc/NeurIPS2025-LEAR,NeurIPS 2025,adam_indirect,not affected,0,Mammoth optim_wd default 0,
+ASCIIJK/MiN-NeurIPS2025,NeurIPS 2025,adam_wd_variable,not affected,,configs select SGD,
+JiangpengHe/CL-LoRA,CVPR 2025,adam_wd_variable,not affected,,configs select SGD,
+MyToumaKazusa/S6MOD,CVPR 2025,adam_wd_literal,not affected,,main runs use AdamW; literal Adam only in an auxiliary buffer,
+huiyiwang01/SEMA-CL,CVPR 2025,adam_wd_variable,not affected,,configs select SGD,
+tf63/ACMap,CVPR 2025,adam_wd_variable,not affected,,configs select SGD,
+RuilinTong/CSReL-Coreset-CL,ICLR 2025,adam_wd_unresolved,not affected,0,CL runners use Adam without weight decay,
+liangzu/tsvd,ICLR 2025,adam_wd_variable,not affected,,"exps/adam = the APER method, optimizer SGD",
+WuYichen-97/SD-Lora-CL,ICLR 2025,adam_wd_variable,not affected,,configs select SGD,
+aimagelab/mammoth,library,adam_wd_variable,not affected,0,optim_wd default 0,
+anwarmaxsum/LEAPGEN,ICLR 2025,adam_wd_variable,not affected,0,configs weight decay 0,
+Minhchuyentoancbn/MoE_PromptCL,NeurIPS 2024,adam_indirect,not affected,0,prompt configs weight decay 0,
+Arvin0313/Mecoin-GFSCIL,NeurIPS 2024,adam_wd_variable,not affected,0,CL stage weight decay 0 (pretraining only),
+iSEE-Laboratory/Revisting_FSCIL,ECCV 2024,adam_wd_variable,not affected,,configs select AdamW,
+longrongyang/RCS-Prompt,ECCV 2024,adam_indirect,not affected,0,,
+piaohongming/Powder,ICML 2024,adam_wd_literal,not affected,0,literal weight_decay=0,
+yeerwen/MedCoSS,CVPR 2024,adam_wd_variable,not affected,,pretraining AdamW; nnU-Net default SGD,
+maorong-wang/CCL-DC,CVPR 2024,adam_wd_literal,not affected,,main runs use AdamW; literal Adam only in an auxiliary buffer,
+CVIR/ConvPrompt,CVPR 2024,adam_wd_variable,not affected,0,,
+sun-hailong/CVPR24-Ease,CVPR 2024,adam_wd_variable,not affected,,configs select SGD,
+JingyangQiao/prompt-gradient-projection,ICLR 2024,adam_indirect,not affected,0,,
+google-research/l2p,ECCV 2022,adam_wd_unresolved,not affected,,flax Adam weight_decay is decoupled (AdamW-style),
+arthurdouillard/incremental_learning.pytorch,ECCV 2020,adam_wd_variable,not affected,,configs select SGD,
+Rhyssiyan/DER-ClassIL.pytorch,CVPR 2021,adam_wd_variable,not affected,,configs select SGD,
+ContinualAI/avalanche,library,adam_wd_literal,not affected,,literal only in the generative-replay generator,

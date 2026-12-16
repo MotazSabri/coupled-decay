@@ -1,0 +1,70 @@
+/NeurocomputingExpansion# python -m pytest -q tests
+python tools/repro_gate.py --results results_tmlr --gpu 0     # run this first, ~10 min
+python run_all.py --tier 12 --out results_tmlr --gpu 0         # new evidence, ~12-15 h
+python run_all.py --tier 13 --out results_tmlr --gpu 0         # more seeds, ~10 h
+python run_all.py --tier 14 --out results_tmlr --gpu 0         # optional, ~3 h
+# in the CGLB environment:
+CGLB_DIR=~/CGLB GPU=0 bash tools/cglb/run_cglb_v2.sh
+python tools/cglb/summarise_cglb_v2.py cglb_results_v2 > cglb_v2_summary.md
+......................................                                                                                                                                         [100%]
+================================================================================== warnings summary ==================================================================================
+tests/test_core.py::test_per_sample_gdc_matches_bruteforce_all_archs
+  /usr/local/lib/python3.12/dist-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+    return _methods._mean(a, axis=axis, dtype=dtype,
+
+tests/test_core.py::test_per_sample_gdc_matches_bruteforce_all_archs
+  /usr/local/lib/python3.12/dist-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+    ret = ret.dtype.type(ret / rcount)
+
+tests/test_core.py::test_head_erasure_mechanism
+  /workspace/NeurocomputingExpansion/tests/test_core.py:283: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+  Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+    return float(W.norm() / W0.norm())
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+38 passed, 3 warnings in 118.75s (0:01:58)
+[run] /usr/local/bin/python -m experiments.e13_benchmark_optim --strategies er --opts adam_l2:1e-4 --heads shared --deterministic --seeds 3 --out /workspace/NeurocomputingExpansion/results_repro_gate
+[env] {'device': 'cuda', 'torch': '2.8.0+cu128', 'gpu': 'NVIDIA RTX PRO 4500 Blackwell'} deterministic=True  argv=--strategies er --opts adam_l2:1e-4 --heads shared --deterministic --seeds 3 --out /workspace/NeurocomputingExpansion/results_repro_gate
+100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 169M/169M [25:02<00:00, 112kB/s]
+[e7|er|s3] T 1 cur=0.798 avg=0.798 (6s)
+[e7|er|s3] T 2 cur=0.692 avg=0.723 (7s)
+[e7|er|s3] T 3 cur=0.648 avg=0.682 (7s)
+[e7|er|s3] T 4 cur=0.714 avg=0.696 (7s)
+[e7|er|s3] T 5 cur=0.860 avg=0.702 (7s)
+[e7|er|s3] T 6 cur=0.696 avg=0.705 (7s)
+[e7|er|s3] T 7 cur=0.746 avg=0.693 (7s)
+[e7|er|s3] T 8 cur=0.778 avg=0.699 (7s)
+[e7|er|s3] T 9 cur=0.736 avg=0.678 (7s)
+[e7|er|s3] T10 cur=0.852 avg=0.698 (7s)
+[e7|er|s3] T11 cur=0.840 avg=0.697 (7s)
+[e7|er|s3] T12 cur=0.810 avg=0.707 (7s)
+[e7|er|s3] T13 cur=0.810 avg=0.694 (7s)
+[e7|er|s3] T14 cur=0.814 avg=0.682 (7s)
+[e7|er|s3] T15 cur=0.816 avg=0.695 (7s)
+[e7|er|s3] T16 cur=0.770 avg=0.698 (8s)
+[e7|er|s3] T17 cur=0.892 avg=0.696 (8s)
+[e7|er|s3] T18 cur=0.838 avg=0.686 (7s)
+[e7|er|s3] T19 cur=0.856 avg=0.709 (7s)
+[e7|er|s3] T20 cur=0.854 avg=0.712 (7s)
+[e13|er|adam_l2:1e-4|shared|s3] final head acc 0.712 probe 0.800 old-head norm 2.424
+[IDENTICAL] er__adam_l2_wd1e-4__shared__s3.json  (env ('2.8.0+cu128', 91002))
+[run] /usr/local/bin/python -m experiments.e13_benchmark_optim --dataset cifar10 --strategies uniform --opts adam_l2:1e-4 --heads shared --deterministic --seeds 0 --out /workspace/NeurocomputingExpansion/results_repro_gate
+[env] {'device': 'cuda', 'torch': '2.8.0+cu128', 'gpu': 'NVIDIA RTX PRO 4500 Blackwell'} deterministic=True  argv=--dataset cifar10 --strategies uniform --opts adam_l2:1e-4 --heads shared --deterministic --seeds 0 --out /workspace/NeurocomputingExpansion/results_repro_gate
+100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 170M/170M [21:33<00:00, 132kB/s]
+[e7|uniform|s0] T 1 cur=0.983 avg=0.983 (22s)
+[e7|uniform|s0] T 2 cur=0.895 avg=0.603 (21s)
+[e7|uniform|s0] T 3 cur=0.952 avg=0.771 (21s)
+[e7|uniform|s0] T 4 cur=0.980 avg=0.610 (21s)
+[e7|uniform|s0] T 5 cur=0.975 avg=0.631 (21s)
+[e13|uniform|adam_l2:1e-4|shared|s0] final head acc 0.631 probe 0.830 old-head norm 0.000
+[DIFFERENT] cifar10-5t__uniform__adam_l2_wd1e-4__shared__s0.json  ref env (None, None)  new env ('2.8.0+cu128', 91002)
+      accuracy_matrix: max |diff| = 0.11299999999999999
+      old_head_norm_ratio: max |diff| = 2.4129240149061696e-15
+      probe_acc_final: max |diff| = 0.048500001430511475
+      final_avg_acc: 0.6755000000000001 vs 0.6312
+      final_avg_acc_val: 0.6688000000000001 vs 0.6355999999999999
+
+GATE FAILED: report new seeds as a separate environment (see docstring)
+
+=== e10_rerun (tier 12): Head erasure (Table 4) with per-seed files, so the table gets paired intervals (only a summary was kept)
+    /usr/local/bin/python -m experiments.e10_head_erasure --configs layered_av hybrid_hh --seeds 0 1 2 3 4 --out results_tmlr

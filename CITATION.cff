@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article."
+title: "Coupled Weight Decay Inflates Forgetting in Continual Learning"
+type: software
+authors:
+  - family-names: "Sabri"
+    given-names: "Motaz"
+    orcid: "https://orcid.org/0000-0002-6560-1179"
+license: MIT
+repository-code: "https://github.com/MotazSabri/coupled-decay"
+version: "1.0.0"
+date-released: "2026-12-01"

@@ -1,0 +1,54 @@
+Reading: /workspace/rebuttal_suite/cglb_results
+  ('CoraFull-CL', 'classIL', 'bare') wd=0: 5 repeats
+  ('CoraFull-CL', 'classIL', 'lwf') wd=0: 5 repeats
+  ('CoraFull-CL', 'taskIL', 'bare') wd=0: 5 repeats
+  ('CoraFull-CL', 'taskIL', 'ergnn') wd=0: 5 repeats
+  ('CoraFull-CL', 'taskIL', 'ewc') wd=0: 5 repeats
+  ('CoraFull-CL', 'taskIL', 'lwf') wd=0: 5 repeats
+  ('CoraFull-CL', 'classIL', 'bare') wd=5e-4: 5 repeats
+  ('CoraFull-CL', 'classIL', 'lwf') wd=5e-4: 5 repeats
+  ('CoraFull-CL', 'taskIL', 'bare') wd=5e-4: 5 repeats
+  ('CoraFull-CL', 'taskIL', 'ergnn') wd=5e-4: 5 repeats
+  ('CoraFull-CL', 'taskIL', 'ewc') wd=5e-4: 5 repeats
+  ('CoraFull-CL', 'taskIL', 'lwf') wd=5e-4: 5 repeats
+Reading: /workspace/rebuttal_suite/cglb_gpu_full
+  ('CoraFull-CL', 'taskIL', 'bare') wd=0: 5 repeats
+  ('CoraFull-CL', 'taskIL', 'ergnn') wd=0: 5 repeats
+  ('CoraFull-CL', 'taskIL', 'ewc') wd=0: 5 repeats
+  ('CoraFull-CL', 'taskIL', 'lwf') wd=0: 5 repeats
+  ('CoraFull-CL', 'taskIL', 'bare') wd=5e-4: 5 repeats
+  ('CoraFull-CL', 'taskIL', 'ergnn') wd=5e-4: 5 repeats
+  ('CoraFull-CL', 'taskIL', 'ewc') wd=5e-4: 5 repeats
+  ('CoraFull-CL', 'taskIL', 'lwf') wd=5e-4: 5 repeats
+
+=== Combined CPU + GPU results ===
+| dataset | mode | method | scale | wd | n | AP | AF |
+|---|---|---|---|---|---|---|---|
+| CoraFull-CL | classIL | bare | % | 0 | 5 | 4.490 ± 0.402 | -92.372 ± 0.743 |
+| CoraFull-CL | classIL | bare | % | 5e-4 | 5 | 2.859 ± 0.005 | -94.856 ± 0.210 |
+| CoraFull-CL | classIL | lwf | % | 0 | 5 | 3.579 ± 0.392 | -92.528 ± 0.393 |
+| CoraFull-CL | classIL | lwf | % | 5e-4 | 5 | 2.909 ± 0.112 | -95.025 ± 0.184 |
+| CoraFull-CL | taskIL | bare | % | 0 | 10 | 87.831 ± 1.979 | -7.677 ± 2.093 |
+| CoraFull-CL | taskIL | bare | % | 5e-4 | 10 | 56.546 ± 2.070 | -39.677 ± 1.918 |
+| CoraFull-CL | taskIL | ergnn | % | 0 | 10 | 94.595 ± 0.315 | -0.661 ± 0.369 |
+| CoraFull-CL | taskIL | ergnn | % | 5e-4 | 10 | 90.917 ± 0.259 | -3.617 ± 0.491 |
+| CoraFull-CL | taskIL | ewc | % | 0 | 10 | 88.083 ± 1.648 | -6.689 ± 1.648 |
+| CoraFull-CL | taskIL | ewc | % | 5e-4 | 10 | 78.865 ± 3.846 | -15.625 ± 4.023 |
+| CoraFull-CL | taskIL | lwf | % | 0 | 10 | 88.749 ± 2.710 | -6.408 ± 2.656 |
+| CoraFull-CL | taskIL | lwf | % | 5e-4 | 10 | 57.671 ± 2.487 | -38.182 ± 2.558 |
+
+=== WD 5e-4 minus WD 0 (paired within each source) ===
+| dataset | mode | method | AP gap | AF gap |
+|---|---|---|---|---|
+| CoraFull-CL | classIL | bare | -1.631 | -2.484 |
+| CoraFull-CL | classIL | lwf | -0.669 | -2.497 |
+| CoraFull-CL | taskIL | bare | -31.284 | -32.000 |
+| CoraFull-CL | taskIL | ergnn | -3.678 | -2.956 |
+| CoraFull-CL | taskIL | ewc | -9.218 | -8.935 |
+| CoraFull-CL | taskIL | lwf | -31.079 | -31.775 |
+
+=== Difference in differences ===
+| dataset | method | AP | AF |
+|---|---|---|---|
+| CoraFull-CL | bare | -29.653 | -29.516 |
+| CoraFull-CL | lwf | -30.409 | -29.277 |

@@ -1,0 +1,28 @@
+# datasets, model weights and caches are downloaded or regenerated, never committed
+data/
+*.pt
+*.pth
+*.ckpt
+results/e14_cache/
+**/val_models/
+results_smoke/
+results_repro_gate/
+logs/
+environment/fingerprint_*.json
+# Python and LaTeX build files
+__pycache__/
+*.pyc
+.pytest_cache/
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.spl
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/*.build.log
+results_revision_check/
+/results/repro_check/repro_diag.txt
+/paper/

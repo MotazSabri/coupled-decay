@@ -1,0 +1,2 @@
+0c72c93c0a9db777c43a13870392733c6c2a48f5 (2024-11-15, latest commit of https://github.com/QueuQ/CGLB at the time of the runs)
+The pre-image of tools/cglb/dgl2.patch matches this commit exactly for both files it changes.

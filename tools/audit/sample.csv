@@ -1,0 +1,426 @@
+group,repo,year,venue,title
+A,libo-huang/preprompt,2026,KDD,PrePrompt: Predictive Prompting for Class Incremental Learning.
+A,EMLS-ICTCAS/P2IOD,2026,CVPR,Parameterized Prompt for Incremental Object Detection
+A,Frank-lilinjie/CVPR26-QKD,2026,CVPR,Quantum-Gated Task-interaction Knowledge Distillation for Pre-trained Model-based Class-Incremental Learning
+A,scarlet0703/EWC-DR,2026,CVPR,Elastic Weight Consolidation Done Right for Continual Learning
+A,yfqi/lifelong_mlr_ifa,2026,CVPR,Lifelong Imitation Learning with Multimodal Latent Replay and Incremental Adjustment
+A,AldrinLake/Dual-E,2026,CVPR,Dual-Estimator: Decoupling Global and Local Semantic Shift for Drift Compensation in Class-Incremental Learning
+A,Nicolas1203/continual_distillation,2026,CVPR,Continual Distillation of Teachers from Different Domains
+A,zjrzjrz/RSIAT,2026,CVPR,Representation-Steered Incremental Adapter-Tuning for Class-Incremental Learning with Pre-Trained Models
+A,Zi-Jian-Gao/MaDQ,2026,CVPR,Re-evaluating Continual VQA: Toward Fair and Robust Evaluation for Multimodal Continual Learning
+A,YonseiML/dpw,2026,CVPR,Enhancing Continual Learning of Vision-Language Models via Dynamic Prefix Weighting
+A,xwangrs/PACTCVPR26,2026,CVPR,PACT: Phase-Like Transition Constraints in Adapter-Based Continual Learning of Vision-Language Models
+A,laymond1/cpsCODA-Prompt,2026,CVPR,Critical Patch-Aware Sparse Prompting with Decoupled Training for Continual Learning on the Edge
+A,YvoGao/TAPE,2026,CVPR,TAPE: Task-Adaptive Prototype Evolution in Audio-Language Models for Fully Few-shot Class-incremental Audio Classification
+A,zyt95579/PDP_IOD,2026,CVPR,Beyond Prompt Degradation: Prototype-guided Dual-pool Prompting for Incremental Object Detection
+A,savadikarc/cheem,2026,CVPR,"CHEEM:Continual Learning by Reuse, New, Adapt and Skip A Hierarchical Exploration-Exploitation Approach"
+A,aup520/FS_CAT,2026,CVPR,Robustness Under Data Scarcity: Few-Shot Continual Adversarial Training for Evolving Threats
+A,zhwhu/CCA-CL,2026,CVPR,Subspace Alignment for CLIP-based Continual Learning via Canonical Correlation Analysis
+A,jingema99/TAL,2026,CVPR,Temporal Imbalance of Positive and Negative Supervision in Class-Incremental Learning
+A,Wangwang-Jia/GOD,2026,CVPR,Geometry-driven OOD Detectors Are Class-Incremental Learners
+A,ZhouKanglei/BriMA,2026,CVPR,BriMA: Bridged Modality Adaptation for Multi-Modal Continual Action Quality Assessment
+A,ouycc/Spectral_MoE,2026,CVPR,Spectral Mixture-of-Experts for Continual Learning
+A,Minhchuyentoancbn/SMoPE,2026,ICLR,One-Prompt Strikes Back: Sparse Mixture of Experts for Prompt-based Continual Learning
+A,Red-Hat-AI-Innovation-Team/mini_trainer,2026,ICLR,Sculpting Subspaces: Constrained Full Fine-Tuning in LLMs for Continual Learning
+A,Continue-Edge-AI-Lab/ProNC,2026,ICLR,Rethinking Continual Learning with Progressive Neural Collapse
+A,zihuanqiu/NUFILT,2026,ICLR,"Null-Space Filtering for Data-Free Continual Model Merging: Preserving Stability, Promoting Plasticity"
+A,Surrey-UP-Lab/MERGETUNE,2026,ICLR,MergeTune: Continued Fine-Tuning of Vision-Language Models
+A,YutingLi0606/Idempotent-Continual-Learning,2026,ICLR,IDER: IDempotent Experience Replay for Reliable Continual Learning
+A,wire-wqz/ConCM,2026,ICLR,Consistency-Driven Calibration and Matching for Few-Shot Class Incremental Learning
+A,yan4xi1/HippoTune,2026,ICLR,HippoTune: A Hippocampal Associative Loop–Inspired Fine-Tuning Method for Continual Learning
+A,gfyddha/Fly-CL,2026,ICLR,Fly-CL: A Fly-Inspired Framework for Enhancing Efficient Decorrelation and Reduced Training Time in Pre-trained Model-based Continual Representation Learning
+A,HXuSz11/BiCyc_ICLR2026,2026,ICLR,Two-Way Is Better Than One: Bidirectional Alignment with Cycle Consistency for Exemplar-Free Class-Incremental Learning
+A,AIGNLAI/EDGE,2026,ICLR,The Lie of the Average: How Class Incremental Learning Evaluation Deceives You?
+A,song-zixuan/CoMEM,2026,ICLR,CoMem: Compositional Concept-Graph Memory for Vision–Language Adaptation
+A,Dongjun0101/Quantized-Gradient-Projection-for-Memory-Efficient-Continual-Learning?tab=readme-ov-file,2026,ICLR,Quantized Gradient Projection for Memory-Efficient Continual Learning
+A,MaolinLuo/KeepLoRA,2026,ICLR,KeepLoRA: Continual Learning with Residual Gradient Adaptation
+A,yaoyz96/low-rank-cl,2026,ICLR,Revisiting Weight Regularization for Low-Rank Continual Learning
+A,datake/FAME,2026,ICLR,Principled Fast and Meta Knowledge Learners for Continual Reinforcement Learning
+A,liaoweiduo/CompSLOT,2026,ICLR,Plug-and-Play Compositionality for Boosting Continual Learning with Foundation Models
+A,zhangzicong518/ConDU,2026,ICLR,Enhanced Continual Learning of Vision-Language Models with Model Fusion
+A,zhoujiahuan1991/ICLR2026-N2L,2026,ICLR,Naming to Learn: Class Incremental Learning for Vision-Language Model with Unlabeled Data
+A,qhmiao/SplitLoRA,2026,ICLR,SplitLoRA: Balancing Stability and Plasticity in Continual Learning Through Gradient Space Splitting
+A,cocogt96/Fed-Duet,2026,ICLR,Fed-Duet: Dual Expert-Orchestrated Framework for Continual Federated Vision-Language Learning
+A,AnAppleCore/FlyGCL,2026,ICLR,FlyPrompt: Brain-Inspired Random-Expanded Routing with Temporal-Ensemble Experts for General Continual Learning
+A,kellian-cottart/active-continual-learning-bayesianbinn,2026,ICML,Active Continual Learning with Metaplastic Binary Bayesian Neural Networks
+A,byzhaoAI/VILA,2026,ICML,Advancing Analytic Class-Incremental Learning through Vision-Language Calibration
+A,LAMDA-CL/ICML2026-AREA,2026,ICML,AREA: Attribute Extraction and Aggregation for CLIP-Based Class-Incremental Learning
+A,yhyet/HC_SOINN,2026,ICML,Beyond Point-wise Neural Collapse: A Topology-Aware Hierarchical Classifier for Class-Incremental Learning
+A,AnAppleCore/CE4L,2026,ICML,"CE$^4$L: Continual Ego, Exo, and Ego-Exo Learning"
+A,prinshul/JASCL,2026,ICML,Continual Segmentation under Joint Nonstationarity
+A,Snowball0823/ECA,2026,ICML,ECA: Efficient Continual Alignment for Open-Ended Image-to-Text Generation.
+A,XSkill-Agent/XSkill,2026,ICML,ExSkill: Continual Learning from Experience and Skills in Multimodal Agents
+A,GIST-IRR/FWH_COCL,2026,ICML,Factor-Wise Homogeneity of Slot-Attention for Continual Object-Centric Learning
+A,njustkmg/ICML26-GR-LoRA,2026,ICML,GR-LoRA: Gradient-Recycling Low-Rank Adaptation for Class-Incremental Learning
+A,dannis97500/HEDP,2026,ICML,HEDP: A Hybrid Energy-Distance Prompt-based Framework for Domain Incremental Learning
+A,Legenddddd/HFRC,2026,ICML,Hierarchical Filtering and Refinement Classification for Few-Shot Class-Incremental Learning
+A,Artificer-AI-Lab/MoRAM,2026,ICML,Little By Little: Continual Learning via Incremental Mixture of Rank-1 Associative Memory Experts
+A,zygao930/MedCRP-CL,2026,ICML,MedCRP-CL: Continual Medical Image Segmentation via Bayesian Nonparametric Semantic Modality Discovery
+A,SunGL001/MePo,2026,ICML,MePo: Meta Post-Refinement for Rehearsal-Free General Continual Learning
+A,Yangqun123456/SAIM,2026,ICML,Merge to Remember: Sharpness-Aware Isotropic Merging for Continual Learning
+A,lihe-maxsize/Lifelong_Unlearning_main,2026,ICML,MLUBench: A Benchmark for Lifelong Unlearning Evaluation in MLLMs
+A,wxr99/HALO_ICML26,2026,ICML,Online Continual Learning with Dynamic Label Hierarchies
+A,SalesforceAIResearch/PLATE,2026,ICML,PLATE: Plasticity-Tunable Efficient Adapters for Geometry-Aware Continual Learning
+A,YaqianZhang/long-term-short-term,2026,ICML,Rethinking Memory in Continual Learning: Beyond a Monolithic Store of the Past
+A,mail-research/retrospective-feature-estimation,2026,ICML,Retrospective Feature Estimation for Continual Learning
+A,LAMDA-CL/Prism,2026,ICML,SAME: Stabilized Mixture-of-Experts for Multimodal Continual Instruction Tuning
+A,LMMMEng/CaRE,2026,ICML,Scaling Continual Learning with Bi-Level Routing Mixture-of-Experts
+A,idanshen/Self-Distillation,2026,ICML,Self-Distillation Enables Continual Learning
+A,antoninbrthn/skill-neologisms,2026,ICML,Skill Neologisms: Towards Skill-based Continual Learning
+A,haodotgu/EBLoRA,2026,ICML,Spectral Imbalance Causes Forgetting in Low-Rank Continual Adaptation
+A,HHHLF/LoDA_ICML2026,2026,ICML,Task-Driven Subspace Decomposition for Knowledge Sharing and Isolation in LoRA-based Continual Learning
+A,WhyDwelledOnAi/continual_Factual_Knowledge_Acquision,2026,ICML,Towards Understanding Continual Factual Knowledge Acquisition of Language Models: From Theory to Algorithm
+A,OptMN-Lab/SABER-ICML-2026,2026,ICML,Turning Back Without Forgetting: Selective Backward Refinement for Parameter-Efficient Continual Learning
+A,chiara-cap/DitHub,2025,NeurIPS,DitHub: A Modular Framework for Incremental Open-Vocabulary Object Detection
+A,L2dulgi/SIL-C,2025,NeurIPS,Policy Compatible Skill Incremental Learning via Lazy Learning Interface
+A,zihuanqiu/MINGLE,2025,NeurIPS,MINGLE: Mixture of Null-Space Gated Low-Rank Experts for Test-Time Continual Model Merging
+A,ydn3229/DCFCL,2025,NeurIPS,Decentralized Dynamic Cooperation of Personalized Models for Federated Continual Learning
+A,qhmiao/P-M-for-Continual-Learning,2025,NeurIPS,"Train with Perturbation, Infer after Merging: A Two-Stage Framework for Continual Learning"
+A,MemEIC/MemEIC,2025,NeurIPS,MemEIC: A Step Toward Continual and Compositional Knowledge Editing
+A,wei-cheng777/HRM-PET,2025,NeurIPS,Hybrid Re-matching for Continual Learning with Parameter-Efficient Tuning
+A,CL-Coder236/LMSRR,2025,NeurIPS,Learning Multi-Source and Robust Representations for Continual Learning
+A,yrluestc/NeurIPS2025-LEAR,2025,NeurIPS,Learning Expandable and Adaptable Representations for Continual Learning
+A,THUMLP/InternAL,2025,NeurIPS,Investigating and Mitigating Catastrophic Forgetting in Medical Knowledge Injection through Internal Knowledge Augmentation Learning
+A,ASCIIJK/MiN-NeurIPS2025,2025,NeurIPS,Mixture of Noise for Pre-Trained Model-Based Class-Incremental Learning
+A,Xiaohao-Liu/CMCL,2025,NeurIPS,Continual Multimodal Contrastive Learning
+A,RuilinTong/PMI-CFS-DFCL,2025,NeurIPS,Model Inversion with Layer-Specific Modeling and Alignment for Data-Free Continual Learning
+A,Christina200/MoDE-official,2025,NeurIPS,Mitigating Intra- and Inter-modal Forgetting in Continual Learning of Unified Multimodal Models
+A,viki760/H-embedding-Guided-Hypernet,2025,NeurIPS,Exploiting Task Relationships in Continual Learning via Transferability-Aware Task Embeddings
+A,JerryWangJun/LLM_CL_SERS,2025,NeurIPS,Self-Evolving Pseudo-Rehearsal for Catastrophic Forgetting with Task Similarity in LLMs
+A,Fhujinwu/CKA-RL,2025,NeurIPS,Continual Knowledge Adaptation for Reinforcement Learning
+A,tanganke/opcm,2025,NeurIPS,Merging on the Fly Without Retraining: A Sequential Approach to Scalable Continual Model Merging
+A,linlany/MindtheGap,2025,ICCV,Mind the Gap: Preserving and Compensating for the Modality Gap in CLIP-Based Continual Learning
+A,ENJOY-Yin-jiong/PHP,2025,ICCV,Progressive Homeostatic and Plastic Prompt Tuning for Audio-Visual Multi-Task Incremental Learning
+A,HaoranChen/Additive-Prompt-Tuning,2025,ICCV,Achieving More with Less: Additive Prompt Tuning for Rehearsal-Free Class-Incremental Learning
+A,Feliciaxyao/NavMorph,2025,ICCV,NavMorph: A Self-Evolving World Model for Vision-and-Language Navigation in Continuous Environments
+A,chenhao-zju/VAMoE,2025,ICCV,VA-MoE: Variables-Adaptive Mixture of Experts for Incremental Weather Forecasting
+A,RAIAN08/FG-OrIU,2025,ICCV,FG-OrIU: Towards Better Forgetting via Feature-Gradient Orthogonality for Incremental Unlearning
+A,Minato-Zackie/SMoLoRA,2025,ICCV,SMoLoRA: Exploring and Defying Dual Catastrophic Forgetting in Continual Visual Instruction Tuning
+A,anwarmaxsum/PROL,2025,ICCV,PROL : Rehearsal Free Continual Learning in Streaming Data via Prompt Online Learning
+A,jan-ackermann/cl-splats,2025,ICCV,CL-Splats: Continual Learning of Gaussian Splatting with Local Optimization
+A,RL-VIG/DMNSP,2025,ICCV,DMNSP: Dynamic Multi-Layer Null Space Projection for Vision-Language Continual Learning
+A,IemProg/QUAD,2025,ICCV,Ask and Remember: A Questions-Only Replay Strategy for Continual Visual Question Answering
+A,tianjiao-j/CCA,2025,ICCV,Causal Disentanglement and Cross-Modal Alignment for Enhanced Few-Shot Learning
+A,JiahuaDong/HVPL,2025,ICCV,Hierarchical Visual Prompt Learning for Continual Video Instance Segmentation
+A,zhoujiahuan1991/ICCV2025-SPRED,2025,ICCV,Self-Reinforcing Prototype Evolution with Dual-Knowledge Cooperation for Semi-Supervised Lifelong Person Re-Identification
+A,Jywsuperman/LGSP,2025,ICCV,Revisiting Pool-based Prompt Learning for Few-shot Class-incremental Learning
+A,LAMDA-CL/ICCV2025-TUNA,2025,ICCV,Integrating Task-Specific and Universal Adapters for Pre-Trained Model-based Class-Incremental Learning
+A,LAMDA-CL/ICCV25-ENGINE,2025,ICCV,External Knowledge Injection for CLIP-Based Class-Incremental Learning
+A,NJUyued/USP4SSCL,2025,ICCV,"Divide-and-Conquer for Enhancing Unlabeled Learning, Stability, and Plasticity in Semi-supervised Continual Learning"
+A,mapolinario94/CODE-CL,2025,ICCV,CODE-CL: Conceptor-Based Gradient Projection for Deep Continual Learning
+A,jianghoucheng/NSE,2025,ACL,Neuron-Level Sequential Editing for Large Language Models
+A,sutakori/CLoRA,2025,ACL,Controlled Low-Rank Adaptation with Subspace Regularization for Continued Training on Large Language Models
+A,Ghy0501/HiDe-LLaVA,2025,ACL,HiDe-LLaVA: Hierarchical Decoupling for Continual Instruction Tuning of Multimodal Large Language Model
+A,Wcxwcxw/GORP,2025,ACL,Continual Gradient Low-Rank Projection Fine-Tuning for LLMs
+A,zyzhang11/DGAR,2025,ACL,A Generative Adaptive Replay Continual Learning Model for Temporal Knowledge Graph Reasoning
+A,viniferagy/MoNIM,2025,ACL,Learn to Memorize: Scalable Continual Learning in Semiparametric Models with Mixture-of-Neighbors Induction Memory
+A,WoodScene/Recurrent_KIF,2025,ACL,Recurrent Knowledge Identification and Fusion for Language Model Continual Learning
+A,apple/ml-tic-lm,2025,ACL,TiC-LM: A Web-Scale Benchmark for Time-Continual LLM Pretraining
+A,ZERO-9215/Online-CL-LLMs,2025,ICML,Exploiting Presentative Feature Distributions for Parameter-Efficient Continual Learning of Large Language Models
+A,fwu11/MACIL,2025,ICML,Navigating Semantic Drift in Task-Agnostic Class-Incremental Learning
+A,zhoujiahuan1991/ICML2025-KA-Prompt,2025,ICML,Componential Prompt-Knowledge Alignment for Domain Incremental Learning
+A,MaolinLuo/LADA,2025,ICML,LADA: Scalable Label-Specific CLIP Adapter for Continual Learning
+A,zhrli324/RLEdit,2025,ICML,Reinforced Lifelong Editing for Language Models
+A,lixiangqi707/3D-FLEG,2025,ICML,Geometric Feature Embedding for Effective 3D Few-Shot Class Incremental Learning
+A,bluecontra/C-CHAIN,2025,ICML,Mitigating Plasticity Loss in Continual Reinforcement Learning by Reducing Churn
+A,jinpeng0528/SEFE,2025,ICML,SEFE: Superficial and Essential Forgetting Eliminator for Multimodal Continual Instruction Tuning
+A,fanrena/NSGP-RePRE,2025,ICML,Demystifying Catastrophic Forgetting in Two-Stage Incremental Object Detector
+A,xingmingyu123456/KnowledgeSwapping,2025,ICML,Understanding the Limits of Lifelong Knowledge Editing in LLMs
+A,ExplainableML/WikiBigEdit,2025,ICML,Knowledge Swapping via Learning and Unlearning
+A,limei0818/BECAME,2025,ICML,BECAME: Bayesian Continual Learning with Adaptive Model Merging
+A,scut-zx/L3A,2025,ICML,L3A: Label-Augmented Analytic Adaptation for Multi-Label Class Incremental Learning
+A,chenzk202212/LwI,2025,ICML,Learning without Isolation: Pathway Protection for Continual Learning
+A,HarveyYi/iDPA,2025,ICML,iDPA: Instance Decoupled Prompt Attention for Incremental Medical Object Detection
+A,XuankunRong/CAN,2025,ICML,CAN: Leveraging Clients As Navigators for Generative Replay in Federated Continual Learning
+A,zaocan666/ALKN,2025,ICML,Adaptive Localization of Knowledge Negation for Continual LLM Unlearning
+A,OSU-NLP-Group/HippoRAG,2025,ICML,From RAG to Memory: Non-Parametric Continual Learning for Large Language Models
+A,RHe502/ICML25-DPCR,2025,ICML,Semantic Shift Estimation via Dual-Projection and Classifier Reconstruction for Exemplar-Free Class-Incremental Learning
+A,ml-research/concon,2025,ICML,Where is the Truth? The Risk of Getting Confounded in a Continual World
+A,wxr99/Cut-Replay,2025,ICML,Cut out and Replay: A Simple yet Versatile Strategy for Multi-Label Online Continual Learning
+A,daihao42/VB-CGCD,2025,ICML,Continual Generalized Category Discovery: Learning and Forgetting from a Bayesian Perspective
+A,njustkmg/ICML25-PGM,2025,ICML,Probabilistic Group Mask Guided Discrete Optimization for Incremental Learning
+A,JingyangQiao/CoIN,2025,ICML,Large Continual Instruction Assistant
+A,FisherCats/CLG-CBM,2025,CVPR,Language Guided Concept Bottleneck Models for Interpretable Continual Learning
+A,zhenyatian/ILPC,2025,CVPR,Activating Sparse Part Concepts for 3D Class Incremental Learning
+A,JiangpengHe/CL-LoRA,2025,CVPR,CL-LoRA: Continual Low-Rank Adaptation for Rehearsal-Free Class-Incremental Learning
+A,yifeiacc/BiLoRA,2025,CVPR,BiLoRA: Almost-orthogonal Parameter Spaces for Continual Learning
+A,MyToumaKazusa/S6MOD,2025,CVPR,Enhancing Online Continual Learning with Plug-and-Play State Space Model and Class-Conditional Mixture of Discretization
+A,Zi-Jian-Gao/Moal,2025,CVPR,Knowledge Memorization and Rumination for Pre-trained Model-based Class-Incremental Learning
+A,qiangzai-lv/RGR-IOD,2025,CVPR,Revisiting Generative Replay for Class Incremental Object Detection
+A,Estrella-fugaz/CVPR25-Duct,2025,CVPR,Dual Consolidation for Pre-Trained Model-Based Domain-Incremental Learning
+A,dtuzi123/DEMD,2025,CVPR,Online Task-Free Continual Learning via Dynamic Expansionable Memory Distribution
+A,YuhangLiuu/H2ST,2025,CVPR,H2ST: Hierarchical Two-Sample Tests for Continual Out-of-Distribution Detection
+A,Ethanhuhuhu/KAC,2025,CVPR,KAC: Kolmogorov-Arnold Classifier for Continual Learning
+A,beautyremain/SUR-LID,2025,CVPR,Stacking Brick by Brick: Aligned Feature Isolation for Incremental Face Forgery Detection
+A,scarlet0703/LoRA-Sub-DRS,2025,CVPR,LoRA Subtraction for Drift-Resistant Space in Exemplar-Free Continual Learning
+A,huiyiwang01/SEMA-CL,2025,CVPR,Self-Expansion of Pre-trained Models with Mixture of Adapters for Continual Learning
+A,yychen016/BiMC,2025,CVPR,Enhancing Few-Shot Class-Incremental Learning via Training-Free Bi-Level Modality Calibration
+A,lilyht/CREATE,2025,CVPR,Reducing Class-wise Confusion for Incremental Learning with Disentangled Manifolds
+A,patrickqrim/ProtoDepth,2025,CVPR,ProtoDepth: Unsupervised Continual Depth Completion with Prototypes
+A,YikeYin97/EIR,2025,CVPR,Beyond Background Shift: Rethinking Instance Replay in Continual Semantic Segmentation
+A,hankyul2/ViewBatchModel,2025,CVPR,Do Your Best and Get Enough Rest for Continual Learning
+A,bwnzheng/TagFex_CVPR2025,2025,CVPR,Task-Agnostic Guided Feature Expansion for Class-Incremental Learning
+A,Luo-Jiaming/GIFT_CL,2025,CVPR,Synthetic Data is an Elegant GIFT for Continual Vision-Language Models
+A,SooLab/SimCIS,2025,CVPR,Rethinking Query-based Transformer for Continual Image Segmentation
+A,qwangcv/SOYO,2025,CVPR,Boosting Domain Incremental Learning: Selecting the Optimal Parameters is All You Need
+A,AIGNLAI/GDDSG,2025,CVPR,Order-Robust Class Incremental Learning: Graph-Driven Dynamic Similarity Grouping
+A,tf63/ACMap,2025,CVPR,Adapter Merging with Centroid Prototype Mapping for Scalable Class-Incremental Learning
+A,kx-wu/CVPR2025_AVQACL,2025,CVPR,AVQACL: A Novel Benchmark for Audio-Visual Question Answering Continual Learning
+A,SkyOfBeginning/FedTA_CVPR2025,2025,CVPR,Handling Spatial-Temporal Data Heterogeneity for Federated Continual Learning via Tail Anchor
+A,FuNz-0/One-for-More,2025,CVPR,One-for-More: Continual Diffusion Model for Anomaly Detection
+A,Renovamen/CoSTEP,2025,CVPR,Learning Conditional Space-Time Prompt Distributions for Video Class-Incremental Learning
+A,HaoranChen/Adaptive-Retention-and-Correction-for-Continual-Learning,2025,ICLR,Adaptive Retention & Correction: Test-Time Training for Continual Learning
+A,RuilinTong/CSReL-Coreset-CL,2025,ICLR,Coreset Selection via Reducible Loss in Continual Learning
+A,liangzu/tsvd,2025,ICLR,TSVD: Bridging Theory and Practice in Continual Learning with Pre-trained Models
+A,GCYZSL/O3-LLM-UNLEARNING,2025,ICLR,On Large Language Model Continual Unlearning
+A,WuYichen-97/SD-Lora-CL,2025,ICLR,SD-LoRA: Scalable Decoupled Low-Rank Adaptation for Class Incremental Learning
+A,Ze-Yang/ADAPT,2025,ICLR,ADAPT: Attentive Self-Distillation and Dual-Decoder Prediction Fusion for Continual Panoptic Segmentation
+A,NeurAI-Lab/SARL,2025,ICLR,Semantic Aware Representation Learning for Lifelong Learning
+A,zzz47zzz/spurious-forgetting,2025,ICLR,Spurious Forgetting in Continual Learning of Language Models
+A,szc12153/CLDyB,2025,ICLR,CLDyB: Towards Dynamic Benchmarking for Continual Learning with Pre-trained Models
+A,Gnomy17/STAR_CL,2025,ICLR,STAR: Stability-Inducing Weight Perturbation for Continual Learning
+A,GangweiJiang/FvForgetting,2025,ICLR,Unlocking the Power of Function Vectors for Characterizing and Mitigating Catastrophic Forgetting in Continual Instruction Tuning
+A,aimagelab/mammoth,2025,ICLR,A Second-Order Perspective on Model Compositionality and Incremental Learning
+A,SmallPigPeppa/C-CLIP,2025,ICLR,C-CLIP: Multimodal Continual Learning for Vision-Language Model
+A,hongjoon0805/Reset-Distill,2025,ICLR,Prevalence of Negative Transfer in Continual Reinforcement Learning: Analyses and a Simple Baseline
+A,adymaharana/adapt-inf,2025,ICLR,Adapt-$\infty$: Scalable Continual Multimodal Instruction Tuning via Dynamic Data Selection
+A,ajozefiak/SelfNormalizedResets,2025,ICLR,Self-Normalized Resets for Plasticity in Continual Learning
+A,wang-qiuchen/PseDet,2025,ICLR,PseDet: Revisiting the Power of Pseudo Label in Incremental Object Detection
+A,seungyoon-woo/MCL-NF,2025,ICLR,Meta-Continual Learning of Neural Fields
+A,anwarmaxsum/LEAPGEN,2025,ICLR,Vision and Language Synergy for Rehearsal Free Continual Learning
+A,kangzhiq/MISA,2025,ICLR,Advancing Prompt-based Methods for Replay-Independent General Continual Learning
+A,ZhouKanglei/ASAL_CVQA,2025,VR-TVCG,Adaptive Score Alignment Learning for Continual Perceptual Quality Assessment of 360-Degree Videos in Virtual Reality
+A,Sperimental3/CHARON,2024,ICPR,Mask and Compress: Efficient Skeleton-based Action Recognition in Continual Learning
+A,Dacaidi/LRFR,2024,ICASSP,Learning a Low-Rank Feature Representation: Achieving Better Trade-Off between Stability and Plasticity in Continual Learning
+A,Zi-Jian-Gao/Maintaining-Fairness-in-LKD-for-CIL,2024,AAAI,Maintaining Fairness in Logit-based Knowledge Distillation for Class-Incremental Learning
+A,Zi-Jian-Gao/Stabilizing-Zero-Shot-Prediction-ZAF,2024,NeurIPS,Stabilizing Zero-Shot Prediction: A Novel Antidote to Forgetting in Continual Vision-Language Tasks
+A,CHEN-YIZHU/GACL,2024,NeurIPS,GACL: Exemplar-Free Generalized Analytic Continual Learning
+A,weiguoPian/ContAV-Sep_NeurIPS2024,2024,NeurIPS,Continual Audio-Visual Sound Separation
+A,liuyuchen-cz/F-OAL,2024,NeurIPS,F-OAL: Forward-only Online Analytic Learning with Fast Training and Low Memory Footprint in Class Incremental Learning
+A,ZhangLab-DeepNeuroCogLab/CSEGG,2024,NeurIPS,Adaptive Visual Scene Understanding: Incremental Scene Graph Generation
+A,wxr99/Forgetting-Ignorance-or-Myopia-Revisiting-Key-Challenges-in-Online-Continual-Learning,2024,NeurIPS,"Forgetting, Ignorance or Myopia: Revisiting Key Challenges in Online Continual Learning"
+A,EMLS-ICTCAS/CLFD,2024,NeurIPS,Continual Learning in the Frequency Domain
+A,perceivelab/SER,2024,NeurIPS,Saliency-driven Experience Replay for Continual Learning
+A,Jinec98/PCoTTA,2024,NeurIPS,PCoTTA: Continual Test-Time Adaptation for Multi-Task Point Cloud Understanding
+A,linghan1997/Regression-based-Analytic-Incremental-Learning,2024,NeurIPS,Advancing Cross-domain Discriminability in Continual Learning of Vision-Language Models
+A,mala-lab/TPP,2024,NeurIPS,Replay-and-Forget-Free Graph Class-Incremental Learning: A Task Profiling and Prompting Approach
+A,WanNaa/C-Flat,2024,NeurIPS,Make Continual Learning Stronger via C-Flat
+A,cruiseresearchgroup/ViLCo,2024,NeurIPS,ViLCo-Bench: VIdeo Language COntinual learning Benchmark
+A,Yanyi-Zhang/CompILer,2024,NeurIPS,"Not Just Object, But State: Compositional Incremental Learning without Forgetting"
+A,grypesc/AdaGauss,2024,NeurIPS,Task-recency bias strikes back: Adapting covariances in Exemplar-Free Class Incremental Learning
+A,drimpossible/RanDumb,2024,NeurIPS,Random Representations Outperform Online Continually Learned Representations
+A,Minhchuyentoancbn/MoE_PromptCL,2024,NeurIPS,Mixture of Experts Meets Prompt-Based Continual Learning
+A,MIFA-Lab/SAFE,2024,NeurIPS,SAFE: Slow and Fast Parameter-Efficient Tuning for Continual Learning with Pre-Trained Models
+A,ybseo-ac/TAALM,2024,NeurIPS,Train-Attention: Meta-Learning Where to Focus in Continual Knowledge Learning
+A,fanyan0411/PsHD,2024,NeurIPS,Persistence Homology Distillation for Semi-supervised Continual Learning
+A,jiaolifengmi/VQ-Prompt,2024,NeurIPS,Vector Quantization Prompting for Continual Learning
+A,srvCodes/clap4clip,2024,NeurIPS,CLAP4CLIP: Continual Learning with Probabilistic Finetuning for Vision-Language Models
+A,Arvin0313/Mecoin-GFSCIL,2024,NeurIPS,An Efficient Memory Module for Graph Few-Shot Class-Incremental Learning
+A,botcs/label-delay-exp,2024,NeurIPS,Label Delay in Online Continual Learning
+A,zugexiaodui/VPTinNSforCL,2024,NeurIPS,Visual Prompt Tuning in Null Space for Continual Learning
+A,hanxiaoxue114/TACO,2024,NeurIPS,A Topology-aware Graph Coarsening Framework for Continual Graph Learning
+A,Jillian555/GSIP,2024,NeurIPS,What Matters in Graph Class Incremental Learning? An Information Preservation Perspective
+A,mashijie1028/Happy-CGCD,2024,NeurIPS,Happy: A Debiased Learning Framework for Continual Generalized Category Discovery
+A,ZhouKanglei/MAGR_CAQA,2024,ECCV,MAGR: Manifold-Aligned Graph Regularization for Continual Action Quality Assessment
+A,zhengyuan-xie/ECCV24_NeST,2024,ECCV24,Early Preparation Pays Off: New Classifier Pre-tuning for Class Incremental Semantic Segmentation
+A,linlany/RAPF,2024,ECCV24,Class-Incremental Learning with CLIP: Adaptive Representation Adjustment and Parameter Fusion
+A,iSEE-Laboratory/BPF,2024,ECCV24,Bridge Past and Future: Overcoming Information Asymmetry in Incremental Object Detection
+A,iSEE-Laboratory/Revisting_FSCIL,2024,ECCV24,Rethinking Few-shot Class-incremental Learning: Learning from Yourself
+A,KHU-AGI/VIL,2024,ECCV24,Versatile Incremental Learning: Towards Class and Domain-Agnostic Incremental Learning
+A,nianticlabs/acezero,2024,ECCV24,Scene Coordinate Reconstruction: Posing of Image Collections via Incremental Learning of a Relocalizer
+A,RoadoneP/ECCV2024_MBS,2024,ECCV24,Mitigating Background Shift in Class-Incremental Semantic Segmentation
+A,dota-109/Web-WILSS,2024,ECCV24,Learning from the Web: Language Drives Weakly-Supervised Incremental Learning for Semantic Segmentation
+A,cr8br0ze/DiffClass-Code,2024,ECCV24,DiffClass: Diffusion-Based Class Incremental Learning
+A,Ghy0501/PILoRA,2024,ECCV24,PILoRA: Prototype Guided Incremental LoRA for Federated Class-Incremental Learning
+A,DawnLIU35/FSCIL-ASP,2024,ECCV24,Few-shot Class Incremental Learning with Attention-Aware Self-Adaptive Prompt
+A,Fischer-Tom/iNeMo,2024,ECCV24,iNeMo: Incremental Neural Mesh Models for Robust Class-Incremental Learning
+A,ANDYZAQ/BARM,2024,ECCV24,Background Adaptation with Residual Modeling for Exemplar-Free Class-Incremental Semantic Segmentation
+A,MayYoY/rPPGDIL,2024,ECCV24,Continual Learning for Remote Physiological Measurement: Minimize Forgetting and Simplify Inference
+A,grypesc/CAMP,2024,ECCV24,Category Adaptation Meets Projected Distillation in Generalized Continual Category Discovery
+A,ErumMushtaq/CroMo-Mixup,2024,ECCV24,CroMo-Mixup: Augmenting Cross-Model Representations for Continual Self-Supervised Learning
+A,lloongx/DIKI,2024,ECCV24,Mind the Interference: Retaining Pre-trained Knowledge in Parameter Efficient Continual Learning of Vision-Language Models
+A,z1358/OBAO,2024,ECCV24,Reshaping the Online Data Buffering and Organizing Mechanism for Continual Test-Time Adaptation
+A,danielm1405/sl-vs-ssl-cl,2024,ECCV24,Revisiting Supervision for Continual Representation Learning
+A,chu0802/SnD,2024,ECCV24,Select and Distill: Selective Dual-Teacher Knowledge Transfer for Continual Learning on Vision-Language Models
+A,HaoranChen/PromptFusion,2024,ECCV24,PromptFusion: Decoupling Stability and Plasticity for Continual Learning
+A,GauravBh1010tt/MD-DETR,2024,ECCV24,Preventing Catastrophic Forgetting through Memory Networks in Continuous Detection
+A,alviur/ldc,2024,ECCV24,Exemplar-free Continual Representation Learning via Learnable Drift Compensation
+A,jinglin-liang/DDDR,2024,ECCV24,Diffusion-Driven Data Replay: A Novel Approach to Combat Forgetting in Federated Class Continual Learning
+A,danielm1405/magmax,2024,ECCV24,MagMax: Leveraging Model Merging for Seamless Continual Learning
+A,jessemelpolio/AnytimeCL,2024,ECCV24,Anytime Continual Learning for Open Vocabulary Classification
+A,IemProg/CoFiMA,2024,ECCV24,Weighted Ensemble Models Are Strong Continual Learners
+A,longrongyang/RCS-Prompt,2024,ECCV24,CLEO: Continual Learning of Evolving Ontologies
+A,alichr/C3PR,2024,ECCV24,Canonical Shape Projection is All You Need for 3D Few-shot Class Incremental Learning
+A,JungHunOh/CLOSER_ECCV2024,2024,ECCV24,CLOSER: Towards Better Representation Learning for Few-Shot Class-Incremental Learning
+A,xwangrs/Approximation_FSCIL-ECCV2024,2024,ECCV24,On the Approximation Risk of Few-Shot Class-Incremental Learning
+A,myz-ah/AwoForget,2024,ECCV24,Adapt without Forgetting: Distill Proximity from Dual Teachers in Vision-Language Models
+A,aminebdj/OpenDistill3D,2024,ECCV24,Continual Learning and Unknown Object Discovery in 3D Scenes via Self-Distillation
+A,jinyi-yoon/Pick-a-back,2024,ECCV24,Pick-a-back: Selective Device-to-Device Knowledge Transfer in Federated Continual Learning
+A,CUHK-AIM-Group/CLIFF,2024,ECCV24,CLIFF: Continual Latent Diffusion for Open-Vocabulary Object Detection
+A,KHU-AGI/OCGCD,2024,ECCV24,Online Continuous Generalized Category Discovery
+A,zqiao11/TSCIL,2024,KDD24,Class-incremental Learning for Time Series: Benchmark and Evaluation
+A,bwnzheng/MRFA_ICML2024,2024,ICML24,Multi-layer Rehearsal Feature Augmentation for Class-Incremental Learning
+A,soochan-lee/SB-MCL,2024,ICML24,Learning to Continually Learn with the Bayesian Principle
+A,Nicolas1203/mkd_ocl,2024,ICML24,Rethinking Momentum Knowledge Distillation in Online Continual Learning
+A,G-JWLEE/STELLA_code,2024,ICML24,STELLA: Continual Audio-Video Pre-training with SpatioTemporal Localized Alignment
+A,vihan-lakshman/diminishing-returns-wide-continual-learning,2024,ICML24,On the Diminishing Returns of Width for Continual Learning
+A,Zoilsen/Comp-FSCIL,2024,ICML24,Compositional Few-Shot Class-Incremental Learning
+A,raymondw2/seq-wm,2024,ICML24,Rapid Learning without Catastrophic Forgetting in the Morris Water Maze
+A,NeurAI-Lab/DARE,2024,ICML24,Gradual Divergence for Seamless Adaptation: A Novel Domain Incremental Learning Method
+A,piaohongming/Powder,2024,ICML24,Federated Continual Learning via Prompt-based Dual Knowledge Transfer
+A,jordangong/CoMasTRe,2024,CVPR,Continual Segmentation with Disentangled Objectness Learning and Class Recognition
+A,liangyanshuo/InfLoRA,2024,CVPR,InfLoRA: Interference-Free Low-Rank Adaptation for Continual Learning
+A,HAIV-Lab/SSIAT,2024,CVPR,Semantically-Shifted Incremental Adapter-Tuning is A Continual ViTransformer
+A,P0werWeirdo/TagFCL,2024,CVPR,Traceable Federated Continual Learning
+A,PKU-ICST-MIPL/C2R,2024,CVPR,Learning Continual Compatible Representation for Re-indexing Free Lifelong Person Re-identification
+A,HaitaoWen/CLearning,2024,CVPR,Class Incremental Learning with Multi-Teacher Distillation
+A,tmtuan1307/lander,2024,CVPR,Text-Enhanced Data-free Approach for Federated Class-Incremental Learning
+A,BurakGurbuz97/NICE,2024,CVPR,NICE: Neurogenesis Inspired Contextual Encoding for Replay-free Class Incremental Learning
+A,zhoujiahuan1991/CVPR2024-FCS,2024,CVPR,FCS: Feature Calibration and Separation for Non-Exemplar Class Incremental Learning
+A,why19991/InSeg,2024,CVPR,Incremental Nuclei Segmentation from Histopathological Images via Future-class Awareness and Compatibility-inspired Distillation
+A,DoubleClass/GMM,2024,CVPR,Generative Multi-modal Models are Good Class Incremental Learners
+A,scok30/tass,2024,CVPR,Task-Adaptive Saliency Guidance for Exemplar-free Class Incremental Learning
+A,isCDX2/DYSON,2024,CVPR,DYSON: Dynamic Feature Space Self-Organization for Online Task-Free Class Incremental Learning
+A,JiazuoYu/MoE-Adapters4CL,2024,CVPR,Boosting Continual Learning of Vision-Language Models via Mixture-of-Experts Adapters
+A,yeerwen/MedCoSS,2024,CVPR,Continual Self-supervised Learning: Towards Universal Multi-modal Medical Data Representation Learning
+A,clovaai/ECLIPSE,2024,CVPR,ECLIPSE: Efficient Continual Learning in Panoptic Segmentation with Visual Prompt Tuning
+A,dtuzi123/DCM,2024,CVPR,Online Task-Free Continual Generative and Discriminative Learning via Dynamic Cluster Memory
+A,maorong-wang/CCL-DC,2024,CVPR,Improving Plasticity in Online Continual Learning via Collaborative Learning
+A,yonseivnl/earlt,2024,CVPR,Learning Equi-angular Representations for Online Continual Learning
+A,Zhanxin-Gao/CPrompt,2024,CVPR,Consistent Prompting for Rehearsal-Free Continual Learning
+A,dipamgoswami/ADC,2024,CVPR,Resurrecting Old Classes with New Data for Exemplar-Free Continual Learning
+A,CVIR/ConvPrompt,2024,CVPR,Convolutional Prompting meets Language Models for Continual Learning
+A,sun-hailong/CVPR24-Ease,2024,CVPR,Expandable Subspace Ensemble for Pre-Trained Model-Based Class-Incremental Learning
+A,KHU-AGI/PriViLege,2024,CVPR,Pre-trained Vision and Language Transformers Are Few-Shot Incremental Learners
+A,AnAppleCore/MOSE,2024,CVPR,Orchestrate Latent Expertise: Advancing Online Continual Learning with Multi-Level Supervision and Reverse Self-Distillation
+A,simomagi/elastic_feature_consolidation,2024,ICLR,Elastic Feature Consolidation For Cold Start Exemplar-Free Incremental Learning
+A,linhaowei1/TPL,2024,ICLR,Class Incremental Learning via Likelihood Ratio Based Task Prediction
+A,michalzajac-ml/pec,2024,ICLR,Prediction Error-based Classification for Class-Incremental Learning
+A,microsoft/LMOps,2024,ICLR,Adapting Large Language Models via Reading Comprehension
+A,snumprlab/cl-alfred,2024,ICLR,Online Continual Learning for Interactive Instruction Following Agents
+A,pkuxmq/HLOP-SNN,2024,ICLR,Hebbian Learning based Orthogonal Projection for Continual Learning of Spiking Neural Networks
+A,JingyangQiao/prompt-gradient-projection,2024,ICLR,Prompt Gradient Projection for Continual Learning
+A,grypesc/SEED,2024,ICLR,Divide and not forget: Ensemble of selectively trained experts in Continual Learning
+A,libo-huang/eTag,2024,AAAI,eTag: Class-Incremental Learning via Embedding Distillation and Task-Oriented Generation
+A,MIV-XJTU/EvoPrompt,2024,AAAI,Evolving Parameterized Prompt Memory for Continual Learning
+A,Lsabetta/MIND,2024,AAAI,MIND: Multi-Task Incremental Network Distillation
+A,fszatkowski/cl-teacher-adaptation,2024,WACV,Adapt Your Teacher: Improving Knowledge Distillation for Exemplar-free Continual Learning
+A,Wang-ML-Lab/unified-continual-learning,2023,NeurIPS,"<a name=""todo""></a > A Unified Approach to Domain Incremental Learning with Memory: Theory and Algorithm"
+A,MachineLearningBCAM/IMRCs-for-incremental-learning-NeurIPS-2023,2023,NeurIPS,Minimax Forward and Backward Learning of Evolving Tasks with Performance Guarantees
+A,k-gyuhak/CLOOD,2023,ICML,Learnability and Algorithm for Continual Learning
+A,Jin0316/GrowBrain,2023,ICCV,Growing a Brain with Sparsity-Inducing Generation for Continual Learning
+A,muzairkhattak/PromptSRC,2023,ICCV,Self-regulating Prompts: Foundational Model Adaptation without Forgetting
+A,ShiWuxuan/PRAKA,2023,ICCV,Prototype Reminiscence and Augmented Asymmetric Knowledge Aggregation for Non-Exemplar Class-Incremental Learning
+A,tianyu139/tangent-model-composition,2023,ICCV,Tangent Model Composition for Ensembling and Continual Fine-tuning
+A,KevinLight831/CTP,2023,ICCV,CTP: Towards Vision-Language Continual Pretraining via Compatible Momentum Contrast and Topology Preservation
+A,TamashaM/NAPA-VQ,2023,ICCV,NAPA-VQ: Neighborhood Aware Prototype Augmentation with Vector Quantization for Continual Learning
+A,stoneMo/CIGN,2023,ICCV,Class-Incremental Grouping Network for Continual Audio-Visual Learning
+A,drimpossible/EvalOCL,2023,ICCV,Rapid Adaptation in Online Continual Learning: Are We Evaluating It Right?
+A,moonjunyyy/si-blurry,2023,ICCV,Online Class Incremental Learning on Stochastic Blurry Task Boundary via Mask and Visual Prompt Tuning
+A,Thunderbeee/ZSCL,2023,ICCV,Preventing Zero-Shot Transfer Degradation in Continual Learning of Vision-Language Models
+A,weiguoPian/AV-CIL_ICCV2023,2023,ICCV,Audio-Visual Class-Incremental Learning
+A,CVIR/contracon,2023,ICCV,Exemplar-Free Continual Transformer with Convolutions
+A,JiahuaDong/HFC,2023,ICCV,Heterogeneous Forgetting Compensation for Class-Incremental Learning
+A,YuyangSunshine/ABR_IOD,2023,ICCV,Augmented Box Replay: Overcoming Foreground Shift for Incremental Object Detection
+A,simplify23/MRN,2023,ICCV,MRN: Multiplexed Routing Network for Incremental Multilingual Text Recognition
+A,gyhandy/Channel-wise-Lightweight-Reprogramming,2023,ICCV,CLR: Channel-wise Lightweight Reprogramming for Continual Learning
+A,GengDavid/SLCA,2023,ICCV,SLCA: Slow Learner with Classifier Alignment for Continual Learning on a Pre-trained Model
+A,weilllllls/OnPro,2023,ICCV,Online Prototype Learning for Online Continual Learning
+A,drimpossible/BudgetCL,2023,CVPR,Computationally Budgeted Continual Learning: What Does Matter?
+A,gydpku/GSA,2023,CVPR,Dealing With Cross-Task Class Discrimination in Online Continual Learning
+A,SunWenJu123/BMKP,2023,CVPR,Decoupling Learning and Remembering: A Bilevel Memory Framework With Knowledge Projection for Task-Incremental Learning
+A,feifeiobama/InfluenceCL,2023,CVPR,Regularizing Second-Order Influences for Continual Learning
+A,dhanajitb/petal,2023,CVPR,A Probabilistic Framework for Lifelong Test-Time Adaptation
+A,FelixHuiweiLin/PCR,2023,CVPR,PCR: Proxy-based Contrastive Replay for Online Class-Incremental Continual Learning
+A,zysong0113/SAVC,2023,CVPR,Learning with Fantasy: Semantic-Aware Virtual Contrastive Constraint for Few-Shot Class-Incremental Learning
+A,yaoyao-liu/CL-DETR,2023,CVPR,Continual Detection Transformer for Incremental Object Detection
+A,GT-RIPL/CODA-Prompt,2023,CVPR,CODA-Prompt: COntinual Decomposed Attention-based Prompting for Rehearsal-Free Continual Learning
+A,xfflzl/CIM-CIL,2023,CVPR,Class-Incremental Exemplar Compression for Class-Incremental Learning
+A,eric11220/pretrained-models-in-CL,2023,WACV,Do Pre-trained Models Benefit Equally in Continual Learning?
+A,NeurAI-Lab/SCoMMER,2023,AAAI,Sparse Coding in a Dual Memory System for Lifelong Learning
+A,Hongbin98/ProCA,2022,ECCV,Prototype-guided continual adaptation for class-incremental unsupervised domain adaptation
+A,k-gyuhak/WPTP,2022,NeurIPS,A Theoretical Study on Solving Continual Learning
+A,zoilsen/clom,2022,NeurIPS,Margin-Based Few-Shot Class-Incremental Learning with Class-Level Overfitting Mitigation
+A,GLAMOR-USC/CLiMB,2022,NeurIPS,CLiMB: A Continual Learning Benchmark for Vision-and-Language Tasks
+A,sharathraparthy/polynomial-mixing-times,2022,NeurIPS,Continual Learning In Environments With Polynomial Mixing Times
+A,sssunqing/example_influence_cl,2022,NeurIPS,Exploring Example Influence in Continual Learning
+A,aimagelab/lider,2022,NeurIPS,On the Effectiveness of Lipschitz-Driven Rehearsal in Continual Learning
+A,QueuQ/CGLB,2022,NeurIPS,CGLB: Benchmark Tasks for Continual Graph Learning
+A,lywang3081/CoSCL,2022,ECCV,CoSCL: Cooperation of Small Continual Learners is Stronger than a Big One
+A,google-research/l2p,2022,ECCV,DualPrompt: Complementary Prompting for Rehearsal-free Continual Learning
+A,Julien-pour/Dynamic-Sparse-Distributed-Memory,2022,ECCV,Online Task-free Continual Learning with Dynamic Sparse Distributed Memory
+A,ashok-arjun/CSCCT,2022,ECCV,Class-Incremental Learning with Cross-Space Clustering and Controlled Transfer
+A,G-U-N/ECCV22-FOSTER,2022,ECCV,FOSTER: Feature Boosting and Compression for Class-Incremental Learning
+A,jianzhangcs/r-dfcil,2022,ECCV,R-DFCIL: Relation-Guided Representation Learning for Data-Free Class Incremental Learning
+A,mbosc/twf,2022,ECCV,Transfer without Forgetting
+A,UIC-Liu-Lab/CPT,2022,EMNLP,Continual Training of Language Models for Few-Shot Learning
+A,zhoudw-zdw/TPAMI-Limit,2022,TPAMI,Few-Shot Class-Incremental Learning by Sampling Multi-Phase Tasks
+A,aimagelab/CSSL,2022,PRL,Continual Semi-Supervised Learning through Contrastive Interpolation Consistency
+A,DonkeyShot21/cassle,2022,CVPR,Self-Supervised Models are Continual Learners
+A,JosephKJ/ELI,2022,CVPR,Energy-based Latent Aligner for Incremental Learning
+A,zju-vipa/MEAT-TIL,2022,CVPR,Meta-attention for ViT-backed Continual Learning
+A,DQiaole/ZITS_inpainting,2022,CVPR,Incremental Transformer Structure Enhanced Image Inpainting with Masking Positional Encoding
+A,Yujun-Shi/CwD,2022,CVPR,Mimicking the Oracle: An Initial Phase Decorrelation Approach for Class Incremental Learning
+A,zhoudw-zdw/CVPR22-Fact,2022,CVPR,Forward Compatible Few-Shot Class-Incremental Learning
+A,conditionWang/FCIL,2022,CVPR,Federated Class-Incremental Learning
+A,k-gyuhak/MORE,2022,CoLLAs,A Multi-Head Model for Continual Learning via Out-of-Distribution Replay
+A,BruceQFWang/learngene,2022,AAAI,Learngene: From Open-World to Your Learning Task
+A,JosephKJ/iOD,2021,TPAMI,Incremental Object Detection via Meta-Learning
+A,dongnana777/Bridging-Non-Co-occurrence,2021,"NeurIPS,",Bridging Non Co-occurrence with Unlabeled In-the-wild Data for Incremental Object Detection
+A,ZixuanKe/PyContinual,2021,"EMNLP,",CLASSIC: Continual and Contrastive Learning of Aspect Sentiment Classification Tasks
+A,JosephKJ/OWOD,2021,"CVPR,",Towards Open World Object Detection
+A,Impression2805/CVPR21_PASS,2021,"CVPR,",Prototype Augmentation and Self-Supervision for Incremental Learning
+A,bigdata-inha/Split-and-Bridge,2021,"AAAI,",Split-and-Bridge: Adaptable Class Incremental Learning within a Single Neural Network
+A,hastings24/rethinking_er,2020,"ICPR,",Rethinking Experience Replay: a Bag of Tricks for Continual Learning
+A,ZixuanKe/CAT,2020,NeurIPS,Continual Learning of a Mixed Sequence of Similar and Dissimilar Tasks
+A,facebookresearch/Adversarial-Continual-Learning,2020,ECCV,Adversarial Continual Learning
+A,tyler-hayes/REMIND,2020,ECCV,REMIND Your Neural Network to Prevent Catastrophic Forgetting
+A,arthurdouillard/incremental_learning.pytorch,2020,ECCV,PODNet: Pooled Outputs Distillation for Small-Tasks Incremental Learning
+A,ZixuanKe/LifelongSentClass,2020,ECML-PKDD,Continual Learning with Knowledge Transfer for Sentiment Classification
+A,yulu0724/SDC-IL,2020,CVPR,Semantic Drift Compensation for Class-Incremental Learning
+A,brjathu/iTAML,2020,CVPR,iTAML : An Incremental Task-Agnostic Meta-learning Approach
+A,yaoyao-liu/mnemonics,2020,CVPR,Mnemonics Training: Multi-Class Incremental Learning without Forgetting
+A,GMvandeVen/brain-inspired-replay,2020,Natrue Communications,Brain-inspired replay for continual learning with artificial neural networks
+A,uvm-neurobotics-lab/ANML,2020,ECAI,Learning to Continually Learn
+A,ivclab/CPG,2019,NeurIPS,"Compacting, Picking and Growing for Unforgetting Continual Learning"
+A,ivclab/PAE,2019,ICMR,Increasingly Packing Multiple Facial-Informatics Modules in A Unified Deep-Learning Model via Lifelong Learning
+A,Khurramjaved96/mrcl,2019,NeurIPS,Meta-Learning Representations for Continual Learning
+A,beijixiong3510/OWM,2019,Nature Machine Intelligence,Continual learning of context-dependent processing in neural networks
+A,wuyuebupt/LargeScaleIncrementalLearning,2019,CVPR,Large Scale Incremental Learning
+A,hshustc/CVPR19_Incremental_Learning,2019,CVPR,Learning a Unified Classifier Incrementally via Rebalancing
+A,facebookresearch/agem,2019,ICLR,Efficient Lifelong Learning with A-GEM
+A,mattriemer/mer,2019,ICLR,Learning to Learn without Forgetting By Maximizing Transfer and Minimizing Interference
+A,xujinfan/Reinforced-Continual-Learning,2018,NIPS,Reinforced Continual Learning
+A,xialeiliu/RotateNetworks,2018,ICPR,Rotate your Networks: Better Weight Consolidation and Less Catastrophic Forgetting (R-EWC)
+A,TonyPod/ESGR,2018,BMVC,Exemplar-Supported Generative Reproduction for Class Incremental Learning
+A,fmcp/EndToEndIncrementalLearning,2018,ECCV,End-to-End Incremental Learning
+A,arunmallya/piggyback,2018,ECCV,Piggyback: Adapting a Single Network to Multiple Tasks by Learning to Mask Weights
+A,rahafaljundi/MAS-Memory-Aware-Synapses,2018,ECCV,Memory Aware Synapses: Learning what (not) to forget
+A,arunmallya/packnet,2018,CVPR,PackNet: Adding Multiple Tasks to a Single Network by Iterative Pruning
+A,joansj/hat,2018,ICML,Overcoming Catastrophic Forgetting with Hard Attention to the Task
+A,ariseff/overcoming-catastrophic,2017,PNAS,Overcoming catastrophic forgetting in neural networks (EWC)
+A,stokesj/EWC,2017,PNAS,Overcoming catastrophic forgetting in neural networks (EWC)
+A,ganguli-lab/pathint,2017,ICML,Continual Learning Through Synaptic Intelligence
+A,facebookresearch/GradientEpisodicMemory,2017,NIPS,Gradient Episodic Memory for Continual Learning
+A,srebuffi/iCaRL,2017,CVPR,iCaRL: Incremental Classifier and Representation Learning
+A,kuc2477/pytorch-deep-generative-replay,2017,NIPS,Continual Learning with Deep Generative Replay
+A,btjhjeon/IMM_tensorflow,2017,NIPS,Overcoming Catastrophic Forgetting by Incremental Moment Matching
+A,lizhitwo/LearningWithoutForgetting,2016,ECCV,Learning without forgetting
+B,sahagobinda/GPM,,,
+B,RAIVNLab/supsup,,,
+B,moskomule/ewc.pytorch,,,
+B,GMvandeVen/continual-learning,,,
+B,chrhenning/hypercl,,,
+B,mmasana/FACIL,,,
+B,NeurAI-Lab/CLS-ER,,,
+B,Rhyssiyan/DER-ClassIL.pytorch,,,
+B,drimpossible/GDumb,,,
+B,chaht01/Co2L,,,
+B,ShipengWang/Adam-NSCL,,,
+B,sangwon79/AGS-CL,,,
+B,csm9493/UCL,,,
+B,Liuy8/TRGP,,,
+B,zhuchen03/OWM,,,
+B,optimass/Maximally_Interfered_Retrieval,,,
+B,ContinualAI/avalanche,,,
+B,G-U-N/PyCIL,,,

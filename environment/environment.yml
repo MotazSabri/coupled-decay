@@ -1,0 +1,19 @@
+# Environment of the final code (every result file that records a PyTorch version): PyTorch 2.8.0, CUDA 12.8 build, on the RTX PRO 4500 Blackwell (sm_120).
+# conda provides Python only; PyTorch has not published conda packages since 2.5, so torch comes from its pip index.
+#   conda env create -f environment/environment.yml
+name: cl-decay
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch==2.8.0+cu128
+      - torchvision==0.23.0+cu128
+      - numpy>=1.26,<3
+      - scipy
+      - scikit-learn
+      - pillow
+      - pytest
+      - timm==1.0.15
